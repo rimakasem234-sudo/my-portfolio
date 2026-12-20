@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smart Park RAG AI Assistant (&ldquo;Digital Park Ranger&rdquo;) | Rima Kasem</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+  <header class="navbar solid" id="navbar">
+    <div class="container nav-inner">
+      <a href="../index.html#hero" class="nav-brand">Rima<span>Kasem</span></a>
+      <a href="../index.html#projects" class="nav-back-btn">&larr; Back to Projects</a>
+    </div>
+  </header>
+
+  <section class="detail-hero">
+    <div class="container">
+      <div class="breadcrumb">
+        <a href="../index.html">Home</a>
+        <span>/</span>
+        <a href="../index.html#projects">Projects</a>
+        <span>/</span>
+        <span>Details</span>
+      </div>
+      <div><span class="status-pill status-pill--completed"><span class="status-dot"></span>Completed &middot; 2026</span></div>
+      <h1 class="detail-title">Smart Park RAG AI Assistant (&ldquo;Digital Park Ranger&rdquo;)</h1>
+      <p class="detail-lead">Conversational Retrieval-Augmented Generation (RAG) assistant grounding visitor responses in official documentation for the I Giganti della Sila reserve.</p>
+      <div class="detail-meta-strip">
+        <div class="detail-meta-card"><span>Domain</span><strong>AI &amp; NLP</strong></div>
+        <div class="detail-meta-card"><span>Status</span><strong>Completed</strong></div>
+        <div class="detail-meta-card"><span>Year</span><strong>2026</strong></div>
+        <div class="detail-meta-card"><span>Interface</span><strong>FastAPI &amp; Gradio</strong></div>
+      </div>
+    </div>
+  </section>
+
+  <main class="detail-main">
+    <div class="container">
+      <section class="detail-section">
+        <h2>Project Overview</h2>
+        <p>
+          A standalone Retrieval-Augmented Generation (RAG) conversational assistant (&ldquo;Digital Park Ranger&rdquo;) designed to answer visitor questions about the &ldquo;I Giganti della Sila&rdquo; nature reserve, including trail difficulty, guided tours, and ecological rules.
+        </p>
+        <div class="flow-strip">
+          <div class="flow-step">
+            <span class="flow-num">1</span>
+            <strong>Document Ingestion</strong>
+            <span>Scraped and organized official reserve documentation and ecological guidelines.</span>
+          </div>
+          <div class="flow-step">
+            <span class="flow-num">2</span>
+            <strong>Dense Embeddings</strong>
+            <span>Converted document chunks into vector embeddings using HuggingFace (all-MiniLM-L6-v2).</span>
+          </div>
+          <div class="flow-step">
+            <span class="flow-num">3</span>
+            <strong>Vector Retrieval</strong>
+            <span>Indexed and retrieved relevant reserve passages from Chroma DB for grounded answers.</span>
+          </div>
+          <div class="flow-step">
+            <span class="flow-num">4</span>
+            <strong>LLM Inference &amp; UI</strong>
+            <span>Orchestrated retrieval chains with LangChain and low-latency Groq (Llama-3.3) inference behind an interactive web interface.</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="detail-section">
+        <h2>Implementation Highlights</h2>
+        <ul class="clean-list">
+          <li>Scraped and indexed official reserve documentation into dense vector embeddings using HuggingFace (all-MiniLM-L6-v2) and Chroma DB.</li>
+          <li>Orchestrated context-grounded retrieval chains with LangChain and low-latency inference via Groq (Llama-3.3).</li>
+          <li>Built an interactive web interface enabling visitors to ask natural-language questions about trail difficulty, guided tours, and reserve rules.</li>
+        </ul>
+
+        <!-- Future slot for interface screenshots & GitHub repository button -->
+
+        <h3>Technologies Used</h3>
+        <div class="tag-row">
+          <span class="tag">Python</span>
+          <span class="tag">RAG</span>
+          <span class="tag">LangChain</span>
+          <span class="tag">HuggingFace (all-MiniLM-L6-v2)</span>
+          <span class="tag">Chroma DB</span>
+          <span class="tag">Groq (Llama-3.3)</span>
+          <span class="tag">FastAPI &amp; Gradio</span>
+        </div>
+      </section>
+
+      <div class="detail-nav-row">
+        <a href="hotels-price-discrimination.html" class="btn btn-outline btn-sm">&larr; Hotels.com Analysis</a>
+        <a href="../index.html#projects" class="btn btn-outline btn-sm">All Projects</a>
+        <a href="al-ghadir-ro.html" class="btn btn-primary btn-sm">Al Ghadir RO App &rarr;</a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      &copy; 2026 Rima Kasem | Telecom Engineer &amp; AI Researcher
+    </div>
+  </footer>
+
+  <script src="../script.js"></script>
+</body>
+</html>

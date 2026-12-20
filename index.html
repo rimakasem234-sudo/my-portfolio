@@ -3,93 +3,195 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Rima Kasem | Telecom Engineer</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Fira+Code:wght@500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <title>Rima Kasem | Telecom Engineer &amp; AI Researcher</title>
+  <meta name="description" content="Portfolio of Rima Kasem — MSc student in Telecommunications Engineering (University of Calabria), Edge–Cloud IoT, Digital Twins, Wireless Sensing, IoT Security, AI/RAG, and UI/UX Design." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
 
-  <!-- Sleek Navbar with ScrollSpy -->
-  <header class="navbar">
-    <div class="container nav-container">
-      <a href="#hero" class="logo">Rima<span>Kasem</span></a>
-      <nav class="nav-links" id="navLinks">
-        <a href="#about" class="nav-item active">About</a>
-        <a href="#education" class="nav-item">Education</a>
-        <a href="#certifications" class="nav-item">Certifications</a>
-        <a href="#research" class="nav-item">Research</a>
-        <a href="#projects" class="nav-item">Projects</a>
-        <a href="#design" class="nav-item">UI/UX</a>
-        <a href="#skills" class="nav-item">Skills</a>
-        <a href="#contact" class="nav-item">Contact</a>
-      </nav>
-      <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">
-        <i class="fas fa-bars"></i>
+  <!-- Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#hero" class="nav-brand" aria-label="Rima Kasem Home">Rima<span>Kasem</span></a>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#certifications">Certifications</a></li>
+        <li><a href="#research">Research</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#uiux">UI/UX</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
       </button>
     </div>
   </header>
 
-  <!-- Animated Network Hero Banner -->
-  <section id="hero" class="hero-banner">
-    <canvas id="networkCanvas"></canvas>
-    <div class="hero-gradient-overlay"></div>
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <div class="hero-grid" aria-hidden="true"></div>
+    <div class="hero-orb hero-orb--1" aria-hidden="true"></div>
+    <div class="hero-orb hero-orb--2" aria-hidden="true"></div>
+    <div class="hero-radar" aria-hidden="true">
+      <div class="radar-ring"></div>
+      <div class="radar-ring"></div>
+      <div class="radar-ring"></div>
+    </div>
+    <canvas id="hero-wave-canvas" aria-hidden="true"></canvas>
 
-    <div class="container hero-banner-content">
-      <h1>Telecom Engineer</h1>
-      <p class="typing-line"><span id="typed-text"></span><span class="cursor">|</span></p>
+    <div class="container hero-content">
+      <div class="hero-eyebrow">
+        <span class="hero-eyebrow-dot"></span>
+        <span>University of Calabria &middot; Smart Sensing, Computing &amp; Networking</span>
+      </div>
+
+      <h1 class="hero-title">Telecom Engineer</h1>
+
+      <div class="hero-typing-wrap" aria-live="polite">
+        <span id="typed-text"></span><span class="hero-cursor" aria-hidden="true"></span>
+      </div>
+
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-hero-primary">
+          Explore Projects
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+        </a>
+        <a href="https://ieeexplore.ieee.org/document/11764067" target="_blank" rel="noopener noreferrer" class="btn btn-hero-ghost">
+          IEEE SWC 2026 Paper
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+        </a>
+      </div>
+
+      <div class="hero-socials" aria-label="Social Links">
+        <a href="https://www.linkedin.com/in/rima-kasem-5a6754287/" target="_blank" rel="noopener noreferrer" class="hero-social-link" aria-label="LinkedIn" title="LinkedIn">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+        </a>
+        <a href="https://github.com/rimakasem234-sudo" target="_blank" rel="noopener noreferrer" class="hero-social-link" aria-label="GitHub" title="GitHub">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/></svg>
+        </a>
+        <a href="https://www.behance.net/rimakasem" target="_blank" rel="noopener noreferrer" class="hero-social-link" aria-label="Behance" title="Behance">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M22 7h-7V5h7v2zm-4.5 3c-2.5 0-4.2 1.8-4.2 4.3 0 2.6 1.7 4.2 4.3 4.2 1.9 0 3.3-.9 3.8-2.4h-2c-.3.5-.9.9-1.7.9-1.2 0-2-.7-2.2-1.9h6.1c.2-2.9-1.2-5.1-4.1-5.1zm-1.9 3.3c.2-1.1.9-1.8 1.9-1.8 1.1 0 1.8.7 1.9 1.8h-3.8zM8.3 11.4c1-.4 1.6-1.2 1.6-2.4 0-2-1.4-3-3.7-3H1v12h5.5c2.5 0 4.1-1.2 4.1-3.4 0-1.5-.8-2.7-2.3-3.2zM3.6 8.2h2.3c1 0 1.5.4 1.5 1.2s-.5 1.2-1.5 1.2H3.6V8.2zm2.6 7.6H3.6v-2.8h2.6c1.1 0 1.7.5 1.7 1.4s-.6 1.4-1.7 1.4z"/></svg>
+        </a>
+        <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=rima.kasem234@gmail.com" target="_blank" rel="noopener noreferrer" class="hero-social-link" aria-label="Email" title="Email">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"></rect><polyline points="22,6 12,13 2,6"></polyline></svg>
+        </a>
+      </div>
     </div>
 
-    <a href="#about" class="scroll-down-btn" aria-label="Scroll to About">
-      <i class="fas fa-chevron-down"></i>
+    <a href="#about" class="scroll-down" aria-label="Scroll to About section">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
     </a>
   </section>
 
-  <!-- About Me Section -->
-  <section id="about" class="section">
+  <!-- About Me -->
+  <section class="section" id="about">
     <div class="container">
-      <div class="section-header">
-        <h2>About Me</h2>
-        <div class="title-line"></div>
+      <div class="section-header reveal">
+        <div class="section-kicker">Profile</div>
+        <h2 class="section-title">About Me</h2>
       </div>
 
       <div class="about-grid">
-        <div class="about-text">
+        <div class="about-text reveal">
           <p>
-            I am <strong>Rima Kasem</strong>, a Master's student in <strong>Telecommunications Engineering</strong> (<em>Smart Sensing, Computing and Networking</em> curriculum) at the <strong>University of Calabria</strong>, Italy, with a BSc in Telecommunications Engineering from the <strong>University of Latakia</strong>, Syria.
+            I am Rima Kasem, a Master's student in Telecommunications Engineering (Smart Sensing, Computing and Networking curriculum) at the University of Calabria, Italy, with a BSc in Telecommunications Engineering from the University of Latakia, Syria.
           </p>
           <p>
-            My academic and technical work focuses on <strong>Edge–Cloud IoT architectures, Digital Twins, wireless sensing, AI Agents &amp; RAG, Generative TinyML, Context-Aware Wearable Systems, and Software-Defined Networking (SDN)</strong>.
+            My academic and technical work focuses on Edge–Cloud IoT architectures, Digital Twins, wireless sensing and indoor localization, IoT security, AI Agents &amp; RAG, Generative TinyML, context-aware wearable systems, and Software-Defined Networking (SDN).
           </p>
           <p>
-            Alongside research and 3+ years of Python and Flutter development, I bring strong visual communication skills in UI/UX and brand identity design. Most recently, I co-authored a peer-reviewed paper published at the <strong>2026 IEEE Smart World Congress (SWC)</strong>.
+            Alongside research, over 3 years of Python development, and 2 years of cross-platform mobile development with Flutter, I bring strong visual communication skills in UI/UX and brand identity design. Most recently, I co-authored a peer-reviewed conference paper published at the 2026 IEEE Smart World Congress (SWC).
           </p>
-          <div class="phd-banner">
-            <i class="fas fa-graduation-cap"></i>
-            <span>Actively seeking a funded <strong>PhD position</strong> starting from <strong>November 2027</strong>.</span>
+
+          <div class="phd-callout">
+            <div class="phd-callout-icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"></path><path d="M6 12v5c3 3 9 3 12 0v-5"></path></svg>
+            </div>
+            <span>Actively seeking a funded PhD position starting from November 2027.</span>
           </div>
         </div>
 
-        <!-- Creative Domain Visual with Offset Frame & Hover Icon Pop -->
-        <div class="about-visual-wrapper">
-          <div class="offset-border"></div>
-          <div class="about-image-card">
-            <img
-              src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80"
-              alt="Telecommunications, Edge-Cloud IoT and Smart Networks"
-              class="domain-photo"
-            />
-            <div class="image-overlay-gradient"></div>
-            <div class="floating-nodes">
-              <span><i class="fas fa-wifi"></i></span>
-              <span><i class="fas fa-cloud"></i></span>
-              <span><i class="fas fa-microchip"></i></span>
+        <div class="about-visual reveal">
+          <div class="about-visual-frame">
+            <div class="about-visual-top">
+              <div class="window-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+              <span class="visual-label">Edge&ndash;Cloud Continuum</span>
             </div>
-            <div class="hover-pop-badge">
-              <i class="fas fa-satellite-dish"></i>
-              <span>Smart Sensing • Edge–Cloud • AI</span>
+
+            <!-- Clean Abstract Vector Illustration: RF Sensing -> Edge -> Cloud / AI -->
+            <svg class="about-svg-scene" viewBox="0 0 380 230" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Abstract telecommunications, edge-cloud computing, and AI illustration">
+              <defs>
+                <linearGradient id="nodeGlow" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.32"/>
+                  <stop offset="100%" stop-color="#1d4ed8" stop-opacity="0.16"/>
+                </linearGradient>
+                <linearGradient id="linkGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                  <stop offset="0%" stop-color="#38bdf8"/>
+                  <stop offset="100%" stop-color="#818cf8"/>
+                </linearGradient>
+              </defs>
+
+              <!-- Wireless signal arcs -->
+              <path d="M 48 158 A 34 34 0 0 1 82 124" stroke="#38bdf8" stroke-width="1.8" stroke-opacity="0.5" stroke-linecap="round"/>
+              <path d="M 38 158 A 48 48 0 0 1 86 110" stroke="#38bdf8" stroke-width="1.5" stroke-opacity="0.32" stroke-linecap="round"/>
+              <path d="M 28 158 A 62 62 0 0 1 90 96" stroke="#38bdf8" stroke-width="1.2" stroke-opacity="0.18" stroke-linecap="round"/>
+
+              <!-- Data links -->
+              <path class="signal-pulse-path" d="M 96 146 C 140 146, 146 92, 190 92" stroke="url(#linkGrad)" stroke-width="2.4" stroke-linecap="round"/>
+              <path class="signal-pulse-path" d="M 96 146 C 142 146, 146 168, 190 168" stroke="#38bdf8" stroke-opacity="0.65" stroke-width="2" stroke-linecap="round"/>
+              <path class="signal-pulse-path" d="M 230 92 C 266 92, 272 126, 304 126" stroke="url(#linkGrad)" stroke-width="2.4" stroke-linecap="round"/>
+              <path class="signal-pulse-path" d="M 230 168 C 266 168, 272 126, 304 126" stroke="#38bdf8" stroke-opacity="0.65" stroke-width="2" stroke-linecap="round"/>
+
+              <!-- Sensor Node -->
+              <rect x="44" y="124" width="52" height="48" rx="12" fill="url(#nodeGlow)" stroke="#38bdf8" stroke-width="1.6"/>
+              <circle cx="70" cy="148" r="10" stroke="#e0f2fe" stroke-width="1.6"/>
+              <circle cx="70" cy="148" r="3.5" fill="#38bdf8"/>
+              <text x="70" y="191" text-anchor="middle" fill="#cbd5e1" font-family="Inter, sans-serif" font-size="10.5" font-weight="600">RF / IoT</text>
+
+              <!-- Edge / Gateway Nodes -->
+              <rect x="166" y="64" width="64" height="52" rx="13" fill="url(#nodeGlow)" stroke="#60a5fa" stroke-width="1.6"/>
+              <rect x="182" y="79" width="32" height="22" rx="4" stroke="#e0f2fe" stroke-width="1.5"/>
+              <line x1="189" y1="86" x2="207" y2="86" stroke="#38bdf8" stroke-width="1.5"/>
+              <line x1="189" y1="93" x2="201" y2="93" stroke="#93c5fd" stroke-width="1.5"/>
+              <text x="198" y="49" text-anchor="middle" fill="#cbd5e1" font-family="Inter, sans-serif" font-size="10.5" font-weight="600">Edge Gateway</text>
+
+              <rect x="166" y="142" width="64" height="52" rx="13" fill="url(#nodeGlow)" stroke="#38bdf8" stroke-width="1.5" stroke-opacity="0.8"/>
+              <circle cx="198" cy="168" r="10" stroke="#e0f2fe" stroke-width="1.4" stroke-dasharray="3 2"/>
+              <path d="M194 168l3 3 5-6" stroke="#38bdf8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+              <text x="198" y="211" text-anchor="middle" fill="#cbd5e1" font-family="Inter, sans-serif" font-size="10.5" font-weight="600">Security &amp; MQTT</text>
+
+              <!-- Cloud / AI Core -->
+              <circle cx="322" cy="126" r="34" fill="url(#nodeGlow)" stroke="#38bdf8" stroke-width="1.8"/>
+              <circle cx="322" cy="126" r="22" stroke="#bae6fd" stroke-width="1" stroke-dasharray="3 3" stroke-opacity="0.7"/>
+              <path d="M312 126l10-10 10 10-10 10z" stroke="#e0f2fe" stroke-width="1.6" fill="rgba(56,189,248,0.22)"/>
+              <circle cx="322" cy="126" r="3" fill="#ffffff"/>
+              <text x="322" y="182" text-anchor="middle" fill="#cbd5e1" font-family="Inter, sans-serif" font-size="10.5" font-weight="600">Twin &amp; AI</text>
+            </svg>
+
+            <div class="about-pill-bar">
+              <span class="about-pill">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"><path d="M5 12.55a11 11 0 0 1 14.08 0"></path><path d="M1.42 9a16 16 0 0 1 21.16 0"></path><path d="M8.53 16.11a6 6 0 0 1 6.95 0"></path><circle cx="12" cy="20" r="1"></circle></svg>
+                Smart Sensing
+              </span>
+              <span class="about-pill">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"></path></svg>
+                Edge&ndash;Cloud
+              </span>
+              <span class="about-pill">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"><rect x="4" y="4" width="16" height="16" rx="2"></rect><rect x="9" y="9" width="6" height="6"></rect><path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"></path></svg>
+                AI
+              </span>
             </div>
           </div>
         </div>
@@ -97,442 +199,748 @@
     </div>
   </section>
 
-  <!-- Education Section -->
-  <section id="education" class="section bg-light">
+  <!-- Education -->
+  <section class="section section-alt" id="education">
     <div class="container">
-      <div class="section-header">
-        <h2>Education</h2>
-        <div class="title-line"></div>
+      <div class="section-header reveal">
+        <div class="section-kicker">Academic Background</div>
+        <h2 class="section-title">Education</h2>
       </div>
 
       <div class="edu-stack">
-        <!-- MSc Card -->
-        <div class="academic-card">
-          <div class="edu-header">
-            <div class="edu-icon"><i class="fas fa-graduation-cap"></i></div>
+        <!-- MSc -->
+        <article class="edu-card reveal">
+          <div class="edu-head">
+            <div class="edu-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"></path><path d="M6 12v5c3 3 9 3 12 0v-5"></path></svg>
+            </div>
             <div>
-              <h3>MSc in Telecommunications Engineering</h3>
+              <h3 class="edu-degree">MSc in Telecommunications Engineering</h3>
               <div class="edu-meta">
-                <span><i class="fas fa-university"></i> University of Calabria</span>
-                <span><i class="far fa-calendar-alt"></i> Sep 2025 – Oct 2027 (expected)</span>
-                <span><i class="fas fa-map-marker-alt"></i> Rende, Italy</span>
+                <span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M5 21V7l8-4v18M19 21V11l-6-4"></path></svg>
+                  University of Calabria
+                </span>
+                <span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+                  Sep 2025 &ndash; Oct 2027 (expected)
+                </span>
+                <span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                  Rende, Italy
+                </span>
               </div>
             </div>
           </div>
-          <p class="edu-desc">
-            <strong>Curriculum:</strong> Smart Sensing, Computing and Networking.
-          </p>
-          <p class="coursework-label">Selected coursework:</p>
-          <div class="coursework-grid">
-            <div class="course-item">
-              <i class="fas fa-cloud"></i>
-              <span>Distributed Systems and Cloud/Edge Computing <strong>(30/30)</strong></span>
-            </div>
-            <div class="course-item">
-              <i class="fas fa-microchip"></i>
-              <span>IoT Sensor Device Programming <strong>(30 cum laude)</strong></span>
-            </div>
-            <div class="course-item">
-              <i class="fas fa-chart-line"></i>
-              <span>Simulation and Performance Optimization <strong>(30/30)</strong></span>
-            </div>
-          </div>
-        </div>
 
-        <!-- BSc Card -->
-        <div class="academic-card">
-          <div class="edu-header">
-            <div class="edu-icon"><i class="fas fa-university"></i></div>
+          <p class="edu-curriculum">Curriculum: Smart Sensing, Computing and Networking.</p>
+          <div class="edu-courses-label">Selected coursework</div>
+          <div class="edu-courses-grid">
+            <div class="course-chip">
+              <span class="course-chip-left">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"></path></svg>
+                Distributed Systems and Cloud/Edge Computing
+              </span>
+              <span class="grade-badge">30/30</span>
+            </div>
+            <div class="course-chip">
+              <span class="course-chip-left">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="2"></rect><rect x="9" y="9" width="6" height="6"></rect></svg>
+                IoT Sensor Device Programming
+              </span>
+              <span class="grade-badge">30 cum laude</span>
+            </div>
+            <div class="course-chip">
+              <span class="course-chip-left">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline></svg>
+                Simulation and Performance Optimization
+              </span>
+              <span class="grade-badge">30/30</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- BSc -->
+        <article class="edu-card reveal">
+          <div class="edu-head">
+            <div class="edu-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>
+            </div>
             <div>
-              <h3>BSc in Telecommunications Engineering</h3>
+              <h3 class="edu-degree">BSc in Telecommunications Engineering</h3>
               <div class="edu-meta">
-                <span><i class="fas fa-university"></i> University of Latakia</span>
-                <span><i class="far fa-calendar-alt"></i> 2016 – 2021</span>
-                <span><i class="fas fa-map-marker-alt"></i> Latakia, Syria</span>
+                <span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M5 21V7l8-4v18M19 21V11l-6-4"></path></svg>
+                  University of Latakia
+                </span>
+                <span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+                  2016 &ndash; 2021
+                </span>
+                <span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                  Latakia, Syria
+                </span>
               </div>
             </div>
           </div>
-          <p class="coursework-label">Selected coursework:</p>
-          <div class="coursework-grid">
-            <div class="course-item"><i class="fas fa-broadcast-tower"></i><span>Wireless Sensor Networks</span></div>
-            <div class="course-item"><i class="fas fa-shield-alt"></i><span>Network Security</span></div>
-            <div class="course-item"><i class="fas fa-network-wired"></i><span>Programming and Networks Management</span></div>
-            <div class="course-item"><i class="fas fa-brain"></i><span>Artificial Intelligence (AI)</span></div>
-            <div class="course-item"><i class="fas fa-wave-square"></i><span>Digital Processing of Image and Audio</span></div>
-            <div class="course-item"><i class="fas fa-microchip"></i><span>Microprocessors and Microcontrollers</span></div>
+
+          <div class="edu-courses-label">Selected coursework</div>
+          <div class="edu-courses-grid">
+            <div class="course-chip">
+              <span class="course-chip-left">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12.55a11 11 0 0 1 14.08 0"></path><circle cx="12" cy="18" r="1.5"></circle></svg>
+                Wireless Sensor Networks
+              </span>
+            </div>
+            <div class="course-chip">
+              <span class="course-chip-left">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+                Network Security
+              </span>
+            </div>
+            <div class="course-chip">
+              <span class="course-chip-left">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="8" rx="2"></rect><rect x="2" y="14" width="20" height="8" rx="2"></rect></svg>
+                Programming and Networks Management
+              </span>
+            </div>
+            <div class="course-chip">
+              <span class="course-chip-left">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2"></path></svg>
+                Artificial Intelligence (AI)
+              </span>
+            </div>
+            <div class="course-chip">
+              <span class="course-chip-left">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><polyline points="21 15 16 10 5 21"></polyline></svg>
+                Digital Processing of Image and Audio
+              </span>
+            </div>
+            <div class="course-chip">
+              <span class="course-chip-left">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="6" y="6" width="12" height="12" rx="2"></rect><path d="M9 1v5M15 1v5M9 18v5M15 18v5"></path></svg>
+                Microprocessors and Microcontrollers
+              </span>
+            </div>
           </div>
-        </div>
+        </article>
       </div>
     </div>
   </section>
 
-  <!-- Certifications Section -->
-  <section id="certifications" class="section">
+  <!-- Certifications -->
+  <section class="section" id="certifications">
     <div class="container">
-      <div class="section-header">
-        <h2>Certifications</h2>
-        <div class="title-line"></div>
+      <div class="section-header reveal">
+        <div class="section-kicker">Continuous Learning</div>
+        <h2 class="section-title">Certifications</h2>
       </div>
 
-      <div class="cert-slider-wrapper">
-        <div class="cert-track" id="certTrack">
-          <!-- Cert 1 -->
-          <div class="cert-card">
-            <div class="cert-badge-icon"><i class="fab fa-python"></i></div>
-            <h3>Python for Data Science, AI &amp; Development</h3>
-            <p class="cert-issuer">Coursera (IBM)</p>
-            <span class="cert-status in-progress"><i class="fas fa-hourglass-half"></i> In Progress</span>
-          </div>
-
-          <!-- Cert 2 -->
-          <div class="cert-card">
-            <div class="cert-badge-icon"><i class="fas fa-globe"></i></div>
-            <h3>Basics of E-Services Course</h3>
-            <p class="cert-issuer">Albalasmeh Business Company LTD – UK</p>
-            <span class="cert-status completed">Completed 2022</span>
-          </div>
-
-          <!-- Cert 3 -->
-          <div class="cert-card">
-            <div class="cert-badge-icon"><i class="fas fa-laptop-code"></i></div>
-            <h3>Website Design</h3>
-            <p class="cert-issuer">University of Latakia</p>
-            <span class="cert-status completed">Completed 2021</span>
-          </div>
-        </div>
-
-        <div class="slider-controls">
-          <button id="certPrev" aria-label="Previous"><i class="fas fa-chevron-left"></i></button>
-          <button id="certNext" aria-label="Next"><i class="fas fa-chevron-right"></i></button>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Research & Publications Section -->
-  <section id="research" class="section bg-light">
-    <div class="container">
-      <div class="section-header">
-        <h2>Research &amp; Publications</h2>
-        <div class="title-line"></div>
-      </div>
-
-      <article class="wide-card">
-        <div class="wide-card-header">
+      <div class="cert-grid">
+        <article class="cert-card cert-card--progress reveal">
           <div>
-            <h3>An Edge–Cloud Digital Twin Platform for Intelligent Smart Park Services</h3>
-            <p class="authors-line">Co-authored with Prof. Giancarlo Fortino • University of Calabria</p>
-            <p class="venue-line">
-              <i class="fas fa-award"></i> Published in the proceedings of the <strong>2026 IEEE Smart World Congress (SWC)</strong> • DOI: <code>10.1109/SWC69865.2026.11764067</code>
-            </p>
+            <div class="cert-top">
+              <div class="cert-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+              </div>
+              <span class="status-pill status-pill--ongoing"><span class="status-dot"></span>In Progress</span>
+            </div>
+            <h3 class="cert-title">Python for Data Science, AI &amp; Development</h3>
+            <p class="cert-issuer">Coursera (IBM)</p>
           </div>
-          <a href="https://ieeexplore.ieee.org/document/11764067" target="_blank" class="btn btn-primary btn-sm">
-            <i class="fas fa-external-link-alt"></i> IEEE Xplore
+          <div class="cert-footer">
+            <span style="font-size:0.8rem;color:var(--text-muted);">Data Science &amp; AI Track</span>
+            <!-- Add credential link once completed:
+            <a href="URL" target="_blank" rel="noopener noreferrer" style="font-size:0.82rem;font-weight:600;color:var(--blue-600);">View Credential &nearr;</a>
+            -->
+          </div>
+        </article>
+
+        <article class="cert-card reveal">
+          <div>
+            <div class="cert-top">
+              <div class="cert-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+              </div>
+              <span class="status-pill status-pill--completed"><span class="status-dot"></span>Completed 2022</span>
+            </div>
+            <h3 class="cert-title">Basics of E-Services Course</h3>
+            <p class="cert-issuer">Albalasmeh Business Company LTD &ndash; UK</p>
+          </div>
+          <div class="cert-footer">
+            <span style="font-size:0.8rem;color:var(--text-muted);">Digital Services</span>
+            <!-- Optional credential link:
+            <a href="URL" target="_blank" rel="noopener noreferrer" style="font-size:0.82rem;font-weight:600;color:var(--blue-600);">View Credential &nearr;</a>
+            -->
+          </div>
+        </article>
+
+        <article class="cert-card reveal">
+          <div>
+            <div class="cert-top">
+              <div class="cert-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
+              </div>
+              <span class="status-pill status-pill--completed"><span class="status-dot"></span>Completed 2021</span>
+            </div>
+            <h3 class="cert-title">Website Design</h3>
+            <p class="cert-issuer">University of Latakia</p>
+          </div>
+          <div class="cert-footer">
+            <span style="font-size:0.8rem;color:var(--text-muted);">Web Design Foundations</span>
+            <!-- Optional credential link:
+            <a href="URL" target="_blank" rel="noopener noreferrer" style="font-size:0.82rem;font-weight:600;color:var(--blue-600);">View Credential &nearr;</a>
+            -->
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Research & Publications -->
+  <section class="section section-alt" id="research">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-kicker">Peer-Reviewed Output</div>
+        <h2 class="section-title">Research &amp; Publications</h2>
+      </div>
+
+      <article class="pub-card reveal">
+        <div class="pub-header">
+          <div style="flex:1;min-width:260px;">
+            <span class="status-pill status-pill--blue"><span class="status-dot"></span>Conference Paper &middot; 2026</span>
+            <h3 class="pub-title">An Edge&ndash;Cloud Digital Twin Platform for Intelligent Smart Park Services</h3>
+            <!-- You can replace this line with the full ordered IEEE author list anytime -->
+            <p class="pub-authors">Multi-author conference paper &middot; Research group of Prof. Giancarlo Fortino, University of Calabria</p>
+            <div class="pub-venue">
+              <span>Published in the proceedings of the <strong>2026 IEEE Smart World Congress (SWC)</strong></span>
+            </div>
+          </div>
+
+          <a href="https://ieeexplore.ieee.org/document/11764067" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+            IEEE Xplore
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
           </a>
         </div>
 
-        <div class="wide-card-body">
-          <div class="project-diagram">
-            <svg viewBox="0 0 320 220" class="clean-svg" xmlns="http://www.w3.org/2000/svg">
-              <rect width="320" height="220" rx="10" fill="#F8FAFC" stroke="#E2E8F0"/>
-              <text x="160" y="22" fill="#1E3A8A" font-size="10.5" font-weight="700" text-anchor="middle" font-family="Inter, sans-serif">I Giganti della Sila – Digital Twin Architecture</text>
-              <rect x="20" y="34" width="280" height="36" rx="6" fill="#1E3A8A"/>
-              <text x="160" y="50" fill="#FFFFFF" font-size="9.5" font-weight="600" text-anchor="middle" font-family="Inter, sans-serif">Cloud Digital Twin &amp; Services</text>
-              <text x="160" y="62" fill="#BFDBFE" font-size="8" text-anchor="middle" font-family="Fira Code, monospace">Eclipse Ditto • InfluxDB • Grafana • ML Trails</text>
-              <rect x="20" y="78" width="280" height="32" rx="6" fill="#DBEAFE" stroke="#93C5FD"/>
-              <text x="160" y="98" fill="#1E3A8A" font-size="9" font-weight="600" text-anchor="middle" font-family="Fira Code, monospace">Eclipse Mosquitto (MQTT Pub/Sub) &amp; Node-RED</text>
-              <rect x="20" y="118" width="280" height="36" rx="6" fill="#EFF6FF" stroke="#BFDBFE"/>
-              <text x="160" y="134" fill="#1E3A8A" font-size="9.5" font-weight="600" text-anchor="middle" font-family="Inter, sans-serif">Edge Gateways &amp; Local Inference</text>
-              <text x="160" y="146" fill="#475569" font-size="8" text-anchor="middle" font-family="Fira Code, monospace">Robustel EG5120 • Acoustic &amp; HAR Filtering</text>
-              <rect x="20" y="162" width="280" height="42" rx="6" fill="#FFFFFF" stroke="#CBD5E1"/>
-              <text x="160" y="179" fill="#0F172A" font-size="9.5" font-weight="600" text-anchor="middle" font-family="Inter, sans-serif">Field Sensing Layer ("I Giganti della Sila")</text>
-              <text x="160" y="193" fill="#64748B" font-size="8" text-anchor="middle" font-family="Fira Code, monospace">S6000U Env Sensors • Wearables • Privacy Vision</text>
-            </svg>
+        <div class="pub-body">
+          <!-- Left: Clean publication metadata card (drop in real paper figure inside assets/ later if desired) -->
+          <!-- Optional future figure slot:
+               <figure><img src="assets/ieee-swc-architecture.png" alt="Smart Park Digital Twin Architecture" /></figure>
+          -->
+          <div class="pub-highlights-panel">
+            <div class="pub-highlights-label">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg>
+              Publication Snapshot
+            </div>
+
+            <div class="pub-meta-grid">
+              <div class="pub-meta-box">
+                <div class="pub-meta-key">Venue</div>
+                <div class="pub-meta-val">IEEE SWC 2026</div>
+              </div>
+              <div class="pub-meta-box">
+                <div class="pub-meta-key">Testbed</div>
+                <div class="pub-meta-val">I Giganti della Sila</div>
+              </div>
+              <div class="pub-meta-box">
+                <div class="pub-meta-key">Architecture</div>
+                <div class="pub-meta-val">4-Layer Edge&ndash;Cloud</div>
+              </div>
+              <div class="pub-meta-box">
+                <div class="pub-meta-key">Type</div>
+                <div class="pub-meta-val">Peer-Reviewed</div>
+              </div>
+            </div>
+
+            <div class="doi-copy-box">
+              <span>DOI: 10.1109/SWC69865.2026.11764067</span>
+              <button type="button" class="copy-mini-btn" data-copy="10.1109/SWC69865.2026.11764067">Copy</button>
+            </div>
           </div>
 
-          <ul class="feature-bullets">
-            <li>Co-designed a four-layer edge–cloud Digital Twin architecture deployed for the <em>"I Giganti della Sila"</em> state reserve in Calabria, Italy.</li>
-            <li>Integrated industrial edge gateways (Robustel EG5120) and environmental sensor nodes (S6000U) via an Eclipse Mosquitto MQTT pub/sub fabric.</li>
-            <li>Synchronized physical park states with central Eclipse Ditto twins, InfluxDB time-series storage, and Grafana real-time telemetry dashboards.</li>
-            <li>Supported ML-based trail recommendations, acoustic sentiment analysis, and privacy-by-design visitor flow analytics.</li>
-          </ul>
-        </div>
+          <div>
+            <ul class="clean-list">
+              <li>Co-designed a four-layer edge&ndash;cloud Digital Twin architecture deployed for the &ldquo;I Giganti della Sila&rdquo; state reserve in Calabria, Italy.</li>
+              <li>Integrated industrial edge gateways (Robustel EG5120) and environmental sensor nodes (S6000U) via an Eclipse Mosquitto MQTT pub/sub fabric.</li>
+              <li>Synchronized physical park states with central Eclipse Ditto twins, InfluxDB time-series storage, and Grafana real-time telemetry dashboards.</li>
+              <li>Supported ML-based trail recommendations, acoustic sentiment analysis, and privacy-by-design visitor flow analytics.</li>
+            </ul>
 
-        <div class="tag-row">
-          <span>Digital Twin</span>
-          <span>Eclipse Ditto</span>
-          <span>MQTT</span>
-          <span>Node-RED</span>
-          <span>InfluxDB</span>
-          <span>Grafana</span>
-          <span>Edge–Cloud IoT</span>
+            <div class="tag-row">
+              <span class="tag">Digital Twin</span>
+              <span class="tag">Eclipse Ditto</span>
+              <span class="tag">MQTT</span>
+              <span class="tag">Node-RED</span>
+              <span class="tag">InfluxDB</span>
+              <span class="tag">Grafana</span>
+              <span class="tag">Edge-Cloud IoT</span>
+              <span class="tag">AWS IoT &amp; Cloud</span>
+            </div>
+          </div>
         </div>
       </article>
     </div>
   </section>
 
-  <!-- Featured Projects Section -->
-  <section id="projects" class="section">
+  <!-- Featured Projects -->
+  <section class="section" id="projects">
     <div class="container">
-      <div class="section-header">
-        <h2>Featured Projects</h2>
-        <div class="title-line"></div>
+      <div class="section-header reveal">
+        <div class="section-kicker">Selected Engineering &amp; Research Work</div>
+        <h2 class="section-title">Featured Projects</h2>
+        <p class="section-subtitle">Click &ldquo;Details&rdquo; on any project to inspect its architecture, methodology, metrics, and technical stack.</p>
+      </div>
+
+      <div class="filter-bar reveal" role="group" aria-label="Filter projects by status">
+        <button type="button" class="filter-btn active" data-filter="all">All Projects (5)</button>
+        <button type="button" class="filter-btn" data-filter="completed">Completed (3)</button>
+        <button type="button" class="filter-btn" data-filter="ongoing">Ongoing (2)</button>
       </div>
 
       <div class="projects-stack">
+        <!-- Project 1: Hotels.com Milan Price Discrimination -->
+        <article class="project-card reveal" data-status="completed">
+          <div class="project-visual project-visual--teal">
+            <span class="project-visual-cat">Data Analysis &amp; Econometrics</span>
+            <div class="project-visual-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"></line><line x1="12" y1="20" x2="12" y2="4"></line><line x1="6" y1="20" x2="6" y2="14"></line></svg>
+            </div>
+            <div class="project-visual-metric">
+              <strong>130 Hotels &middot; 780 Obs.</strong>
+              <span>+0.71% Western EU gap (p = 0.015)</span>
+            </div>
+          </div>
 
-        <!-- Project 1: Wi-Fi CSI Indoor Localization -->
-        <article class="wide-card">
-          <div class="wide-card-header">
+          <div class="project-body">
             <div>
-              <h3>Wi-Fi CSI Indoor Localization Pipeline</h3>
-              <p class="project-summary-line">
-                End-to-end software pipeline for room-level indoor positioning using Wi-Fi Channel State Information (CSI) amplitude features, MQTT streaming, and machine learning inference.
+              <div class="project-head">
+                <h3 class="project-title">Digital Markets &amp; Price Discrimination Analysis: Hotels.com in Milan</h3>
+                <span class="status-pill status-pill--completed"><span class="status-dot"></span>Completed &middot; Dec 2026</span>
+              </div>
+              <p class="project-summary">
+                Empirical study testing international price discrimination on Hotels.com for the exact same Milan hotel basket across six EU VPN locations.
               </p>
-            </div>
-            <span class="status-pill">Completed • 2026</span>
-          </div>
-
-          <div class="wide-card-body">
-            <div class="project-diagram">
-              <svg viewBox="0 0 320 210" class="clean-svg" xmlns="http://www.w3.org/2000/svg">
-                <rect width="320" height="210" rx="10" fill="#F8FAFC" stroke="#E2E8F0"/>
-                <text x="160" y="22" fill="#1E3A8A" font-size="10.5" font-weight="700" text-anchor="middle" font-family="Inter, sans-serif">Wi-Fi CSI Localization Pipeline</text>
-                
-                <rect x="25" y="36" width="270" height="34" rx="6" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.4"/>
-                <text x="160" y="51" fill="#0F172A" font-size="9.5" font-weight="600" text-anchor="middle" font-family="Inter, sans-serif">1. CSI Data Publisher (Synthetic / Gateway)</text>
-                <text x="160" y="63" fill="#64748B" font-size="8" text-anchor="middle" font-family="Fira Code, monospace">480 Subcarrier Amplitude Samples (4 Rooms)</text>
-
-                <line x1="160" y1="70" x2="160" y2="86" stroke="#2563EB" stroke-width="1.5"/>
-
-                <rect x="25" y="86" width="270" height="32" rx="6" fill="#EFF6FF" stroke="#93C5FD"/>
-                <text x="160" y="106" fill="#1E3A8A" font-size="9.5" font-weight="600" text-anchor="middle" font-family="Fira Code, monospace">2. Eclipse Mosquitto MQTT Broker</text>
-
-                <line x1="160" y1="118" x2="160" y2="134" stroke="#2563EB" stroke-width="1.5"/>
-
-                <rect x="25" y="134" width="270" height="58" rx="6" fill="#1E3A8A"/>
-                <text x="160" y="152" fill="#FFFFFF" font-size="9.5" font-weight="600" text-anchor="middle" font-family="Inter, sans-serif">3. Python ML Inference Subscriber</text>
-                <text x="160" y="166" fill="#DBEAFE" font-size="8" text-anchor="middle" font-family="Fira Code, monospace">scikit-learn: kNN &amp; Random Forest Classifiers</text>
-                <text x="160" y="180" fill="#93C5FD" font-size="8" text-anchor="middle" font-family="Fira Code, monospace">Real-time Room Prediction Output</text>
-              </svg>
+              <ul class="clean-list">
+                <li>Built a Python scraper with NordVPN across 3 Western EU (Italy, France, Germany) and 3 Eastern EU (Hungary, Romania, Bulgaria) locations within a 33-minute window on 9 Dec 2026.</li>
+                <li>Standardized currencies using 9 Dec 2026 ECB reference rates and validated unpaired vs. paired within-hotel t-tests in Stata 19 SE (+6.78 &euro; gap; paired p = 0.0001).</li>
+                <li>Clustered OLS regression on ln(Price) (R&sup2; = 0.5974) revealed a +0.71% Western EU gap driven mainly by Italy (+1.52%, p &lt; 0.001), with ~75% of hotels priced uniformly.</li>
+              </ul>
             </div>
 
-            <ul class="feature-bullets">
-              <li>Generated a structured 480-sample Wi-Fi CSI synthetic dataset modeling multi-room RF propagation signatures prior to hardware deployment.</li>
-              <li>Built a local Mosquitto MQTT publisher/subscriber pipeline in Python to stream live CSI packets from a simulated gateway.</li>
-              <li>Trained and evaluated supervised <strong>k-Nearest Neighbors (kNN)</strong> and <strong>Random Forest</strong> classifiers using <code>scikit-learn</code> for real-time room inference.</li>
-            </ul>
-          </div>
-
-          <div class="tag-row">
-            <span>Python</span>
-            <span>Wi-Fi CSI</span>
-            <span>Mosquitto MQTT</span>
-            <span>scikit-learn</span>
-            <span>kNN &amp; Random Forest</span>
-            <span>Indoor Positioning</span>
+            <div class="project-footer">
+              <div class="tag-row">
+                <span class="tag">Python</span>
+                <span class="tag">NordVPN</span>
+                <span class="tag">Stata 19 SE</span>
+                <span class="tag">OLS Regression</span>
+                <span class="tag">Web Scraping</span>
+              </div>
+              <div class="project-actions">
+                <a href="projects/hotels-price-discrimination.html" class="btn btn-primary btn-sm">Details &rarr;</a>
+              </div>
+            </div>
           </div>
         </article>
 
         <!-- Project 2: Smart Park RAG AI Assistant -->
-        <article class="wide-card">
-          <div class="wide-card-header">
+        <article class="project-card reveal" data-status="completed">
+          <div class="project-visual">
+            <span class="project-visual-cat">AI &amp; NLP</span>
+            <div class="project-visual-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+            </div>
+            <div class="project-visual-metric">
+              <strong>RAG Assistant</strong>
+              <span>I Giganti della Sila Reserve</span>
+            </div>
+          </div>
+
+          <div class="project-body">
             <div>
-              <h3>Smart Park RAG AI Assistant ("Digital Park Ranger")</h3>
-              <p class="project-summary-line">
-                Retrieval-Augmented Generation (RAG) conversational assistant designed to answer visitor questions about <em>"I Giganti della Sila"</em> nature reserve.
+              <div class="project-head">
+                <h3 class="project-title">Smart Park RAG AI Assistant (&ldquo;Digital Park Ranger&rdquo;)</h3>
+                <span class="status-pill status-pill--completed"><span class="status-dot"></span>Completed &middot; 2026</span>
+              </div>
+              <p class="project-summary">
+                Standalone Retrieval-Augmented Generation (RAG) conversational assistant answering visitor questions about &ldquo;I Giganti della Sila&rdquo; nature reserve.
               </p>
-            </div>
-            <span class="status-pill">AI &amp; NLP</span>
-          </div>
-
-          <div class="wide-card-body">
-            <div class="project-diagram">
-              <svg viewBox="0 0 320 200" class="clean-svg" xmlns="http://www.w3.org/2000/svg">
-                <rect width="320" height="200" rx="10" fill="#F8FAFC" stroke="#E2E8F0"/>
-                <text x="160" y="22" fill="#1E3A8A" font-size="10.5" font-weight="700" text-anchor="middle" font-family="Inter, sans-serif">RAG Knowledge Retrieval Pipeline</text>
-                
-                <rect x="25" y="38" width="125" height="52" rx="6" fill="#EFF6FF" stroke="#2563EB"/>
-                <text x="87" y="60" fill="#1E3A8A" font-size="9" font-weight="600" text-anchor="middle" font-family="Inter, sans-serif">Reserve Docs &amp; Web</text>
-                <text x="87" y="74" fill="#475569" font-size="8" text-anchor="middle" font-family="Fira Code, monospace">all-MiniLM-L6-v2</text>
-
-                <line x1="150" y1="64" x2="170" y2="64" stroke="#2563EB" stroke-width="1.5"/>
-
-                <rect x="170" y="38" width="125" height="52" rx="6" fill="#FFFFFF" stroke="#2563EB"/>
-                <text x="232" y="60" fill="#1E3A8A" font-size="9" font-weight="600" text-anchor="middle" font-family="Inter, sans-serif">Chroma DB</text>
-                <text x="232" y="74" fill="#475569" font-size="8" text-anchor="middle" font-family="Fira Code, monospace">Semantic Vector Index</text>
-
-                <line x1="232" y1="90" x2="232" y2="116" stroke="#2563EB" stroke-width="1.5"/>
-
-                <rect x="25" y="116" width="270" height="60" rx="6" fill="#1E3A8A"/>
-                <text x="160" y="138" fill="#FFFFFF" font-size="9.5" font-weight="600" text-anchor="middle" font-family="Inter, sans-serif">LangChain + Groq API (Llama-3.3-70B)</text>
-                <text x="160" y="154" fill="#DBEAFE" font-size="8" text-anchor="middle" font-family="Fira Code, monospace">Grounded Answers on Trails, Rules &amp; Activities</text>
-              </svg>
+              <ul class="clean-list">
+                <li>Scraped and indexed official reserve documentation into dense vector embeddings using HuggingFace (all-MiniLM-L6-v2) and Chroma DB.</li>
+                <li>Orchestrated context-grounded retrieval chains with LangChain and low-latency inference via Groq (Llama-3.3).</li>
+                <li>Built an interactive web interface allowing visitors to query trail difficulty, guided tours, and ecological rules accurately.</li>
+              </ul>
             </div>
 
-            <ul class="feature-bullets">
-              <li>Scraped and indexed official reserve documentation into dense vector embeddings using HuggingFace (<code>all-MiniLM-L6-v2</code>) and <strong>Chroma DB</strong>.</li>
-              <li>Orchestrated context-grounded retrieval chains with <strong>LangChain</strong> and low-latency inference via <strong>Groq (Llama-3.3)</strong>.</li>
-              <li>Built an interactive web interface allowing visitors to query trail difficulty, guided tours, and ecological rules accurately.</li>
-            </ul>
-          </div>
-
-          <div class="tag-row">
-            <span>Python</span>
-            <span>RAG</span>
-            <span>LangChain</span>
-            <span>Chroma DB</span>
-            <span>Groq (Llama-3.3)</span>
-            <span>FastAPI &amp; Gradio</span>
+            <div class="project-footer">
+              <div class="tag-row">
+                <span class="tag">Python</span>
+                <span class="tag">RAG</span>
+                <span class="tag">LangChain</span>
+                <span class="tag">Chroma DB</span>
+                <span class="tag">Groq (Llama-3.3)</span>
+                <span class="tag">FastAPI &amp; Gradio</span>
+              </div>
+              <div class="project-actions">
+                <a href="projects/smart-park-rag.html" class="btn btn-primary btn-sm">Details &rarr;</a>
+              </div>
+            </div>
           </div>
         </article>
 
-        <!-- Project 3: Al Ghadir RO Logistics App -->
-        <article class="wide-card">
-          <div class="wide-card-header">
+        <!-- Project 3: Al Ghadir RO -->
+        <article class="project-card reveal" data-status="completed">
+          <div class="project-visual project-visual--slate">
+            <span class="project-visual-cat">Flutter &amp; Firebase</span>
+            <div class="project-visual-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2"></rect><line x1="12" y1="18" x2="12.01" y2="18"></line></svg>
+            </div>
+            <div class="project-visual-metric">
+              <strong>Cross-Platform App</strong>
+              <span>30-Day Cycles &amp; 4-Day Scheduler</span>
+            </div>
+          </div>
+
+          <div class="project-body">
             <div>
-              <h3>Al Ghadir RO — Mobile Logistics &amp; Sales Automation App</h3>
-              <p class="project-summary-line">
+              <div class="project-head">
+                <h3 class="project-title">Al Ghadir RO &mdash; Mobile Logistics &amp; Sales Automation App</h3>
+                <span class="status-pill status-pill--completed"><span class="status-dot"></span>Completed &middot; 2026</span>
+              </div>
+              <p class="project-summary">
                 Production cross-platform mobile system automating water distribution schedules, customer subscriptions, and field-agent navigation.
               </p>
-            </div>
-            <span class="status-pill">Flutter &amp; Firebase</span>
-          </div>
-
-          <div class="wide-card-body">
-            <div class="project-diagram">
-              <svg viewBox="0 0 320 200" class="clean-svg" xmlns="http://www.w3.org/2000/svg">
-                <rect width="320" height="200" rx="10" fill="#F8FAFC" stroke="#E2E8F0"/>
-                <text x="160" y="22" fill="#1E3A8A" font-size="10.5" font-weight="700" text-anchor="middle" font-family="Inter, sans-serif">Al Ghadir RO System Architecture</text>
-                
-                <rect x="25" y="38" width="270" height="42" rx="6" fill="#1E3A8A"/>
-                <text x="160" y="56" fill="#FFFFFF" font-size="9.5" font-weight="600" text-anchor="middle" font-family="Inter, sans-serif">Flutter &amp; Dart Mobile Client</text>
-                <text x="160" y="70" fill="#DBEAFE" font-size="8" text-anchor="middle" font-family="Fira Code, monospace">4-Day Visit Scheduler • 30-Day Lifecycle</text>
-
-                <line x1="95" y1="80" x2="95" y2="112" stroke="#2563EB" stroke-width="1.5"/>
-                <line x1="225" y1="80" x2="225" y2="112" stroke="#2563EB" stroke-width="1.5"/>
-
-                <rect x="25" y="112" width="128" height="62" rx="6" fill="#EFF6FF" stroke="#2563EB"/>
-                <text x="89" y="136" fill="#1E3A8A" font-size="9" font-weight="600" text-anchor="middle" font-family="Inter, sans-serif">Cloud Firestore</text>
-                <text x="89" y="150" fill="#475569" font-size="8" text-anchor="middle" font-family="Fira Code, monospace">Real-time Streams</text>
-
-                <rect x="167" y="112" width="128" height="62" rx="6" fill="#FFFFFF" stroke="#2563EB"/>
-                <text x="231" y="136" fill="#1E3A8A" font-size="9" font-weight="600" text-anchor="middle" font-family="Inter, sans-serif">External APIs</text>
-                <text x="231" y="150" fill="#475569" font-size="8" text-anchor="middle" font-family="Fira Code, monospace">Waze / Maps &amp; WhatsApp</text>
-              </svg>
+              <ul class="clean-list">
+                <li>Implemented real-time Cloud Firestore streams tracking 30-day customer subscription cycles and automated renewal alerts.</li>
+                <li>Engineered a 4-day recurring visit scheduling algorithm to optimize daily delivery routes for field representatives.</li>
+                <li>Integrated deep-linking with Google Maps / Waze for instant GPS navigation and one-tap WhatsApp customer notifications.</li>
+              </ul>
             </div>
 
-            <ul class="feature-bullets">
-              <li>Implemented real-time Cloud Firestore streams tracking 30-day customer subscription cycles and automated renewal alerts.</li>
-              <li>Engineered a 4-day recurring visit scheduling algorithm to optimize daily delivery routes for field representatives.</li>
-              <li>Integrated deep-linking with <strong>Google Maps / Waze</strong> for instant GPS navigation and one-tap <strong>WhatsApp</strong> customer notifications.</li>
-            </ul>
-          </div>
-
-          <div class="tag-row">
-            <span>Flutter</span>
-            <span>Dart</span>
-            <span>Cloud Firestore</span>
-            <span>Real-time Streams</span>
-            <span>Google Maps &amp; Waze API</span>
-            <span>WhatsApp Integration</span>
+            <div class="project-footer">
+              <div class="tag-row">
+                <span class="tag">Flutter</span>
+                <span class="tag">Dart</span>
+                <span class="tag">Cloud Firestore</span>
+                <span class="tag">Real-time Streams</span>
+                <span class="tag">Maps &amp; Waze API</span>
+                <span class="tag">WhatsApp</span>
+              </div>
+              <div class="project-actions">
+                <a href="projects/al-ghadir-ro.html" class="btn btn-primary btn-sm">Details &rarr;</a>
+              </div>
+            </div>
           </div>
         </article>
 
+        <!-- Project 4: Wi-Fi CSI Indoor Localization (Ongoing) -->
+        <article class="project-card reveal" data-status="ongoing">
+          <div class="project-visual project-visual--amber">
+            <span class="project-visual-cat">Wireless Sensing</span>
+            <div class="project-visual-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.55a11 11 0 0 1 14.08 0"></path><path d="M1.42 9a16 16 0 0 1 21.16 0"></path><path d="M8.53 16.11a6 6 0 0 1 6.95 0"></path><circle cx="12" cy="20" r="1"></circle></svg>
+            </div>
+            <div class="project-visual-metric">
+              <strong>802.11ac CSI</strong>
+              <span>40 m&sup2; &middot; 0.5 m Grid Baseline</span>
+            </div>
+          </div>
+
+          <div class="project-body">
+            <div>
+              <div class="project-head">
+                <h3 class="project-title">Precision GPS-Free Indoor Localization (RSSI / Wi-Fi CSI)</h3>
+                <span class="status-pill status-pill--ongoing"><span class="status-dot"></span>Ongoing &middot; 2026</span>
+              </div>
+              <p class="project-summary">
+                System architecture, protocol selection, and data pipeline baseline for 802.11ac Channel State Information (CSI) indoor localization (802.11ax excluded for gateway communication).
+              </p>
+              <ul class="clean-list">
+                <li>Dual-interface Raspberry Pi 4B gateways (BCM43455C0 + Nexmon CSI Extractor): internal 2.4 GHz Monitor Mode capture paired with an external 5 GHz 802.11ac USB backhaul adapter.</li>
+                <li>Deployment plan over a 40 m&sup2; space using 1x ESP32-C5 end node and 2&ndash;3x Raspberry Pi 4B gateways with 0.5 m grid mapping and 35&ndash;40 rotational readings per point.</li>
+                <li>Live telemetry architecture routing topic <code>CSI info/AP_ID</code> through a Mosquitto MQTT broker into a persistent Paho-MQTT Python subscriber grouping messages by sequence number.</li>
+              </ul>
+            </div>
+
+            <div class="project-footer">
+              <div class="tag-row">
+                <span class="tag">802.11ac CSI</span>
+                <span class="tag">ESP32-C5</span>
+                <span class="tag">Raspberry Pi 4B</span>
+                <span class="tag">Nexmon CSI</span>
+                <span class="tag">Mosquitto MQTT</span>
+                <span class="tag">Paho-MQTT</span>
+              </div>
+              <div class="project-actions">
+                <a href="projects/wifi-csi-localization.html" class="btn btn-primary btn-sm">Details &rarr;</a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 5: IoT Security I2C MITM (Ongoing - Proposal Approved) -->
+        <article class="project-card reveal" data-status="ongoing">
+          <div class="project-visual project-visual--security">
+            <span class="project-visual-cat">IoT Security</span>
+            <div class="project-visual-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><path d="m9 12 2 2 4-4"></path></svg>
+            </div>
+            <div class="project-visual-metric">
+              <strong>Proposal Approved</strong>
+              <span>I2C MITM &amp; HMAC Defense</span>
+            </div>
+          </div>
+
+          <div class="project-body">
+            <div>
+              <div class="project-head">
+                <h3 class="project-title">Smart Cooling System: I2C Bus MITM &amp; Lightweight Defense</h3>
+                <span class="status-pill status-pill--ongoing"><span class="status-dot"></span>Ongoing &middot; 2026</span>
+              </div>
+              <p class="project-summary">
+                Proposal approved and currently in implementation: investigating physical I2C bus vulnerabilities on a smart rack cooling loop alongside lightweight cryptographic authentication and fail-safe control.
+              </p>
+              <ul class="clean-list">
+                <li>Hardware loop pairing an LM75 temperature sensor (0x48) with dual ESP32 nodes driving a relay and fan (ON &gt; 30 &deg;C, OFF &lt; 28 &deg;C, Timeout &rarr; ON).</li>
+                <li>Inline RP2040 Pico MITM threat model covering 5 attack classes: Listen, Modify (e.g., 45 &deg;C &rarr; 22 &deg;C), Replay, Pre-play, and Delay / Drop.</li>
+                <li>Comparing plaintext baseline (D0), Counter + HMAC (D1a), and Nonce + HMAC (D1b) over 10 trials/config via USB Serial CSV logging and PulseView logic analyzer.</li>
+              </ul>
+            </div>
+
+            <div class="project-footer">
+              <div class="tag-row">
+                <span class="tag">ESP32</span>
+                <span class="tag">LM75 (I2C)</span>
+                <span class="tag">RP2040 Pico</span>
+                <span class="tag">HMAC</span>
+                <span class="tag">PulseView</span>
+                <span class="tag">Python</span>
+              </div>
+              <div class="project-actions">
+                <a href="projects/iot-security-i2c.html" class="btn btn-primary btn-sm">Details &rarr;</a>
+              </div>
+            </div>
+          </div>
+        </article>
       </div>
     </div>
   </section>
 
-  <!-- UI/UX & Brand Identity Section -->
-  <section id="design" class="section bg-light">
+  <!-- UI/UX & Brand Identity -->
+  <section class="section section-alt" id="uiux">
     <div class="container">
-      <div class="section-header">
-        <h2>UI/UX &amp; Brand Identity</h2>
-        <div class="title-line"></div>
+      <div class="section-header reveal">
+        <div class="section-kicker">Visual Communication &amp; Product Design</div>
+        <h2 class="section-title">UI/UX &amp; Brand Identity</h2>
       </div>
 
       <div class="design-grid">
-        <div class="design-card">
-          <div class="design-icon"><i class="fas fa-vector-square"></i></div>
-          <div class="design-info">
+        <article class="design-card reveal">
+          <div>
             <span class="design-badge">Corporate Brand Identity</span>
-            <h3>Softech Software LLC</h3>
+            <div class="design-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
+            </div>
+            <h3 class="design-title">Softech Software LLC</h3>
             <p>
-              Designed the complete visual identity for a software engineering firm, crafting a geometric monogram combining square code brackets (<code>[]</code>) with the negative space of the letter <strong>"S"</strong>, alongside brand color palettes, stationery, and corporate signage.
+              Designed the complete visual identity for a software engineering firm, crafting a geometric monogram combining square code brackets ([]) with the negative space of the letter &ldquo;S&rdquo;, alongside brand color palettes, stationery, and corporate signage.
             </p>
           </div>
-        </div>
+          <div>
+            <a href="https://www.behance.net/rimakasem" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
+              View on Behance
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+            </a>
+          </div>
+        </article>
 
-        <div class="design-card">
-          <div class="design-icon"><i class="fas fa-layer-group"></i></div>
-          <div class="design-info">
+        <article class="design-card reveal">
+          <div>
             <span class="design-badge">Product UI/UX &amp; Print</span>
-            <h3>Al Ghadir RO Visual System</h3>
+            <div class="design-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"></rect><path d="M3 9h18M9 21V9"></path></svg>
+            </div>
+            <h3 class="design-title">Al Ghadir RO Visual System</h3>
             <p>
               Designed the end-to-end mobile interface for field agents alongside CMYK print-ready promotional flyers and corporate business cards, ensuring visual consistency across digital and physical touchpoints.
             </p>
           </div>
+          <div>
+            <a href="projects/al-ghadir-ro.html" class="btn btn-outline btn-sm">View Project Details &rarr;</a>
+          </div>
+        </article>
+      </div>
+
+      <div class="design-more-wrap reveal">
+        <a href="https://www.behance.net/rimakasem" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+          Explore Full Portfolio on Behance &nearr;
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Technical Skills -->
+  <section class="section" id="skills">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-kicker">Core Competencies</div>
+        <h2 class="section-title">Technical Skills</h2>
+      </div>
+
+      <div class="skills-grid">
+        <div class="skill-group-card reveal">
+          <div class="skill-group-head">
+            <div class="skill-group-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12.55a11 11 0 0 1 14.08 0"></path><path d="M1.42 9a16 16 0 0 1 21.16 0"></path><circle cx="12" cy="19" r="1.5"></circle></svg>
+            </div>
+            <h3 class="skill-group-title">Networking, IoT &amp; Embedded</h3>
+          </div>
+          <div class="skill-pills">
+            <span class="skill-pill">Edge&ndash;Cloud &amp; Digital Twins</span>
+            <span class="skill-pill">Eclipse Ditto</span>
+            <span class="skill-pill">MQTT &amp; Node-RED</span>
+            <span class="skill-pill">Wi-Fi CSI (802.11ac) &amp; Wireless Sensing</span>
+            <span class="skill-pill">ESP32 &amp; ESP32-C5</span>
+            <span class="skill-pill">Raspberry Pi 4B &amp; Nexmon</span>
+            <span class="skill-pill">I2C Security &amp; HMAC</span>
+            <span class="skill-pill">SDN &amp; Network Simulation</span>
+            <span class="skill-pill">AWS IoT &amp; Cloud</span>
+          </div>
+        </div>
+
+        <div class="skill-group-card reveal">
+          <div class="skill-group-head">
+            <div class="skill-group-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="18" y1="20" x2="18" y2="10"></line><line x1="12" y1="20" x2="12" y2="4"></line><line x1="6" y1="20" x2="6" y2="14"></line></svg>
+            </div>
+            <h3 class="skill-group-title">AI, Data &amp; Analytics</h3>
+          </div>
+          <div class="skill-pills">
+            <span class="skill-pill">Python</span>
+            <span class="skill-pill">Machine Learning &amp; RAG</span>
+            <span class="skill-pill">LangChain &amp; Chroma DB</span>
+            <span class="skill-pill">InfluxDB &amp; Grafana</span>
+            <span class="skill-pill">Stata 19 SE</span>
+            <span class="skill-pill">Econometrics &amp; OLS</span>
+            <span class="skill-pill">PulseView Logic Analyzer</span>
+          </div>
+        </div>
+
+        <div class="skill-group-card reveal">
+          <div class="skill-group-head">
+            <div class="skill-group-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+            </div>
+            <h3 class="skill-group-title">Software &amp; Mobile Development</h3>
+          </div>
+          <div class="skill-pills">
+            <span class="skill-pill">Flutter &amp; Dart</span>
+            <span class="skill-pill">Firebase / Cloud Firestore</span>
+            <span class="skill-pill">Paho-MQTT</span>
+            <span class="skill-pill">FastAPI &amp; Gradio</span>
+            <span class="skill-pill">Git &amp; GitHub</span>
+            <span class="skill-pill">Web Scraping</span>
+          </div>
+        </div>
+
+        <div class="skill-group-card reveal">
+          <div class="skill-group-head">
+            <div class="skill-group-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="13.5" cy="6.5" r=".5"></circle><circle cx="17.5" cy="10.5" r=".5"></circle><circle cx="8.5" cy="7.5" r=".5"></circle><circle cx="6.5" cy="12.5" r=".5"></circle><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z"></path></svg>
+            </div>
+            <h3 class="skill-group-title">Design &amp; Visual Identity</h3>
+          </div>
+          <div class="skill-pills">
+            <span class="skill-pill">Figma</span>
+            <span class="skill-pill">Adobe Creative Suite</span>
+            <span class="skill-pill">UI/UX Design</span>
+            <span class="skill-pill">Brand Identity</span>
+            <span class="skill-pill">Print Design (CMYK)</span>
+          </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Technical Skills Section -->
-  <section id="skills" class="section">
+  <!-- Contact -->
+  <section class="section section-alt" id="contact">
     <div class="container">
-      <div class="section-header">
-        <h2>Technical Skills</h2>
-        <div class="title-line"></div>
+      <div class="section-header reveal">
+        <div class="section-kicker">Collaboration &amp; PhD Inquiries</div>
+        <h2 class="section-title">Get In Touch</h2>
+        <p class="section-subtitle">Open to research collaborations and funded PhD opportunities starting from November 2027.</p>
       </div>
 
-      <div class="skills-pills">
-        <span class="skill-pill"><i class="fab fa-python"></i> Python</span>
-        <span class="skill-pill"><i class="fas fa-project-diagram"></i> Edge–Cloud &amp; Digital Twins</span>
-        <span class="skill-pill"><i class="fas fa-broadcast-tower"></i> MQTT &amp; Node-RED</span>
-        <span class="skill-pill"><i class="fas fa-wifi"></i> Wi-Fi CSI &amp; Wireless Sensing</span>
-        <span class="skill-pill"><i class="fas fa-brain"></i> Machine Learning &amp; RAG</span>
-        <span class="skill-pill"><i class="fas fa-database"></i> Chroma DB &amp; InfluxDB</span>
-        <span class="skill-pill"><i class="fas fa-network-wired"></i> SDN &amp; Network Simulation</span>
-        <span class="skill-pill"><i class="fas fa-mobile-alt"></i> Flutter &amp; Dart</span>
-        <span class="skill-pill"><i class="fas fa-fire"></i> Firebase / Firestore</span>
-        <span class="skill-pill"><i class="fab fa-aws"></i> AWS IoT &amp; Cloud</span>
-        <span class="skill-pill"><i class="fab fa-git-alt"></i> Git &amp; GitHub</span>
-        <span class="skill-pill"><i class="fab fa-figma"></i> Figma &amp; Adobe Creative Suite</span>
+      <div class="contact-grid reveal">
+        <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=rima.kasem234@gmail.com" target="_blank" rel="noopener noreferrer" class="contact-card">
+          <div class="contact-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="2" y="4" width="20" height="16" rx="2"></rect><polyline points="22,6 12,13 2,6"></polyline></svg>
+          </div>
+          <div>
+            <div class="contact-label">Email</div>
+            <div class="contact-val">rima.kasem234@gmail.com</div>
+          </div>
+        </a>
+
+        <a href="https://www.linkedin.com/in/rima-kasem-5a6754287/" target="_blank" rel="noopener noreferrer" class="contact-card">
+          <div class="contact-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+          </div>
+          <div>
+            <div class="contact-label">LinkedIn</div>
+            <div class="contact-val">rima-kasem-5a6754287</div>
+          </div>
+        </a>
+
+        <a href="https://github.com/rimakasem234-sudo" target="_blank" rel="noopener noreferrer" class="contact-card">
+          <div class="contact-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/></svg>
+          </div>
+          <div>
+            <div class="contact-label">GitHub</div>
+            <div class="contact-val">rimakasem234-sudo</div>
+          </div>
+        </a>
+
+        <a href="https://www.behance.net/rimakasem" target="_blank" rel="noopener noreferrer" class="contact-card">
+          <div class="contact-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M22 7h-7V5h7v2zm-4.5 3c-2.5 0-4.2 1.8-4.2 4.3 0 2.6 1.7 4.2 4.3 4.2 1.9 0 3.3-.9 3.8-2.4h-2c-.3.5-.9.9-1.7.9-1.2 0-2-.7-2.2-1.9h6.1c.2-2.9-1.2-5.1-4.1-5.1zm-1.9 3.3c.2-1.1.9-1.8 1.9-1.8 1.1 0 1.8.7 1.9 1.8h-3.8zM8.3 11.4c1-.4 1.6-1.2 1.6-2.4 0-2-1.4-3-3.7-3H1v12h5.5c2.5 0 4.1-1.2 4.1-3.4 0-1.5-.8-2.7-2.3-3.2zM3.6 8.2h2.3c1 0 1.5.4 1.5 1.2s-.5 1.2-1.5 1.2H3.6V8.2zm2.6 7.6H3.6v-2.8h2.6c1.1 0 1.7.5 1.7 1.4s-.6 1.4-1.7 1.4z"/></svg>
+          </div>
+          <div>
+            <div class="contact-label">Behance</div>
+            <div class="contact-val">behance.net/rimakasem</div>
+          </div>
+        </a>
+
+        <div class="contact-card">
+          <div class="contact-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+          </div>
+          <div>
+            <div class="contact-label">Location</div>
+            <div class="contact-val">Rende, Calabria, Italy</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-actions reveal">
+        <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=rima.kasem234@gmail.com" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Send Email via Gmail</a>
+        <button type="button" class="btn btn-outline btn-sm" data-copy="rima.kasem234@gmail.com">Copy Email Address</button>
       </div>
     </div>
   </section>
 
-  <!-- Get In Touch Section -->
-  <section id="contact" class="section bg-light">
+  <!-- Footer -->
+  <footer class="footer">
     <div class="container">
-      <div class="section-header">
-        <h2>Get In Touch</h2>
-        <div class="title-line"></div>
-      </div>
-
-      <div class="contact-list">
-        <div class="contact-item">
-          <i class="fas fa-envelope"></i>
-          <span><strong>Email:</strong> <a href="https://mail.google.com/mail/?view=cm&fs=1&to=rima.kasem234@gmail.com" target="_blank">rima.kasem234@gmail.com</a></span>
-        </div>
-        <div class="contact-item">
-          <i class="fab fa-linkedin"></i>
-          <span><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/rima-kasem-5a6754287/" target="_blank">linkedin.com/in/rima-kasem-5a6754287</a></span>
-        </div>
-        <div class="contact-item">
-          <i class="fas fa-map-marker-alt"></i>
-          <span><strong>Location:</strong> Rende, Calabria, Italy</span>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Dark Navy Bottom Bar -->
-  <footer class="bottom-bar">
-    <div class="container">
-      <p>© 2026 Rima Kasem | Telecom Engineer &amp; AI Researcher</p>
+      &copy; 2026 Rima Kasem | Telecom Engineer &amp; AI Researcher
     </div>
   </footer>
+
+  <button type="button" class="back-to-top" id="back-to-top" aria-label="Back to top">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"></polyline></svg>
+  </button>
 
   <script src="script.js"></script>
 </body>

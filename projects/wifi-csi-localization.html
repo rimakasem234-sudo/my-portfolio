@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Precision GPS-Free Indoor Localization (RSSI / Wi-Fi CSI) | Rima Kasem</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+  <header class="navbar solid" id="navbar">
+    <div class="container nav-inner">
+      <a href="../index.html#hero" class="nav-brand">Rima<span>Kasem</span></a>
+      <a href="../index.html#projects" class="nav-back-btn">&larr; Back to Projects</a>
+    </div>
+  </header>
+
+  <section class="detail-hero">
+    <div class="container">
+      <div class="breadcrumb">
+        <a href="../index.html">Home</a>
+        <span>/</span>
+        <a href="../index.html#projects">Projects</a>
+        <span>/</span>
+        <span>Details</span>
+      </div>
+      <div><span class="status-pill status-pill--ongoing"><span class="status-dot"></span>Ongoing &middot; 2026 &middot; Architecture &amp; Baseline</span></div>
+      <h1 class="detail-title">Precision GPS-Free Indoor Localization (RSSI / Wi-Fi CSI)</h1>
+      <p class="detail-lead">System architecture, dual-band capture design, and MQTT telemetry pipeline baseline targeting 802.11ac Channel State Information (CSI) indoor localization.</p>
+      <div class="detail-meta-strip">
+        <div class="detail-meta-card"><span>Domain</span><strong>Wireless Sensing</strong></div>
+        <div class="detail-meta-card"><span>Status</span><strong>Ongoing (Pitch &amp; Baseline)</strong></div>
+        <div class="detail-meta-card"><span>Protocol</span><strong>802.11ac CSI</strong></div>
+        <div class="detail-meta-card"><span>Hardware</span><strong>ESP32-C5 &amp; Raspberry Pi 4B</strong></div>
+      </div>
+    </div>
+  </section>
+
+  <main class="detail-main">
+    <div class="container">
+      <section class="detail-section">
+        <h2>Project Status &amp; Methodology Baseline</h2>
+        <p>
+          This project is currently at the architecture, protocol selection, and data pipeline design stage targeting <strong>802.11ac Channel State Information (CSI)</strong> for indoor localization across a 40 m&sup2; environment. 802.11ac is selected over 802.11n for its up to 80 MHz bandwidth and higher subcarrier count, while <strong>802.11ax is explicitly excluded</strong> for gateway communication.
+        </p>
+        <div class="kpi-grid">
+          <div class="kpi-card">
+            <div class="kpi-value">40 m&sup2;</div>
+            <div class="kpi-label">Target indoor coverage area</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-value">0.5 m</div>
+            <div class="kpi-label">Physical calibration grid spacing</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-value">35&ndash;40</div>
+            <div class="kpi-label">Readings per grid point (rotational)</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-value">802.11ac</div>
+            <div class="kpi-label">Target CSI protocol baseline</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="detail-section">
+        <h2>Technology Trade-off: RSSI vs. CSI</h2>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Criterion</th>
+                <th>RSSI (Received Signal Strength Indicator)</th>
+                <th>CSI (Channel State Information)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>Feature Density</td><td>Single scalar per frame per receiver</td><td>Amplitude and phase per subcarrier, per antenna</td></tr>
+              <tr><td>Hardware Requirements</td><td>Any Wi-Fi chip, no modification</td><td>Specific supported chip, driver, and Nexmon patch required</td></tr>
+              <tr><td>Robustness to Multipath</td><td>Low (vulnerable to fading and shadows)</td><td>High (high spatial resolution)</td></tr>
+              <tr><td>AP Density Required</td><td>Higher needed</td><td>Lower</td></tr>
+              <tr><td>Implementation Complexity</td><td>Low</td><td>Moderate to High</td></tr>
+              <tr><td>Literature &amp; Research</td><td>Very saturated</td><td>Actively growing</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="detail-section">
+        <h2>Hardware Architecture &amp; Dual-Interface Solution</h2>
+        <div class="flow-strip">
+          <div class="flow-step">
+            <span class="flow-num">1</span>
+            <strong>End Node (Emitting)</strong>
+            <span>1x ESP32-C5 (battery powered). 802.11ax disabled during gateway communication to ensure protocol matching.</span>
+          </div>
+          <div class="flow-step">
+            <span class="flow-num">2</span>
+            <strong>Gateways (CSI Extraction)</strong>
+            <span>2&ndash;3x Raspberry Pi 4B equipped with Broadcom BCM43455C0 Wi-Fi chip and Nexmon CSI Extractor firmware.</span>
+          </div>
+          <div class="flow-step">
+            <span class="flow-num">3</span>
+            <strong>Dual-Interface Routing</strong>
+            <span>Internal 2.4 GHz interface locked in Monitor Mode for CSI capture; external 5 GHz 802.11ac USB adapter for server backhaul.</span>
+          </div>
+          <div class="flow-step">
+            <span class="flow-num">4</span>
+            <strong>Local Server</strong>
+            <span>Laptop hosting the Mosquitto MQTT broker and offline/live machine learning inference host.</span>
+          </div>
+        </div>
+        <div class="info-note">
+          <strong>Why dual bands?</strong> Separating 2.4 GHz (Monitor Mode CSI capture, chosen for superior indoor wall penetration over 5 GHz) from 5 GHz (USB backhaul to the laptop server) prevents local network traffic from polluting the CSI capture environment. While 2 APs (one per room) is the baseline, 3 APs are specified to maintain coverage around opposing doors in Room 1.
+        </div>
+      </section>
+
+      <section class="detail-section">
+        <h2>Dataset Collection &amp; Live Telemetry Pipeline</h2>
+        <ul class="clean-list">
+          <li>Establish a (0,0) physical reference point at the bottom-left corner of the 40 m&sup2; space and map a 0.5 m grid across the floor.</li>
+          <li>Capture 35&ndash;40 readings per grid point across multiple device rotations to account for human body blocking.</li>
+          <li>Edge gateways publish CSI messages under MQTT wildcard topic <code>CSI info/AP_ID</code> to the Mosquitto MQTT broker.</li>
+          <li>A persistent Paho-MQTT Python subscriber asynchronously groups incoming multi-gateway messages by sequence number (<code>seq_id</code>) for offline dataset logging or online live ML inference.</li>
+        </ul>
+
+        <h3>Data Payload Anatomy</h3>
+        <code class="payload-code">seq_id | x | y | RSSI_AP1 | RSSI_AP2 | CSI_AP1 / CSI_AP2 (Amplitude / Phase vectors across N subcarriers) | AP_ID</code>
+
+        <h3>Deployment Bill of Materials (BOM)</h3>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr><th>Network &amp; Processing Hardware</th><th>Infrastructure &amp; Auxiliary</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>1x ESP32-C5 Microcontroller (End node)</td><td>3x Portable Battery Banks / Power Sources</td></tr>
+              <tr><td>2&ndash;3x Raspberry Pi 4B (Nexmon-compatible gateways)</td><td>1x Breadboard (for ESP32 mounting)</td></tr>
+              <tr><td>2&ndash;3x 5 GHz 802.11ac USB Wi-Fi Adapters</td><td>1x Physical Measuring Tape (for 0.5 m grid mapping)</td></tr>
+              <tr><td>1x Laptop (MQTT Broker / ML Host)</td><td>Assorted mounting tape and positioning stands</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>Future Extension</h3>
+        <p>Leveraging the same infrastructure for passive human presence detection (analyzing ambient CSI wave perturbations caused by the human body) to support smart-building lighting and HVAC automation without requiring wearable end nodes.</p>
+
+        <h3>Technologies Used</h3>
+        <div class="tag-row">
+          <span class="tag">802.11ac CSI</span>
+          <span class="tag">ESP32-C5</span>
+          <span class="tag">Raspberry Pi 4B</span>
+          <span class="tag">Broadcom BCM43455C0</span>
+          <span class="tag">Nexmon CSI Extractor</span>
+          <span class="tag">5 GHz USB Adapter</span>
+          <span class="tag">Mosquitto MQTT</span>
+          <span class="tag">Paho-MQTT</span>
+          <span class="tag">Python</span>
+        </div>
+      </section>
+
+      <div class="detail-nav-row">
+        <a href="al-ghadir-ro.html" class="btn btn-outline btn-sm">&larr; Al Ghadir RO App</a>
+        <a href="../index.html#projects" class="btn btn-outline btn-sm">All Projects</a>
+        <a href="iot-security-i2c.html" class="btn btn-primary btn-sm">IoT Security (I2C) &rarr;</a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      &copy; 2026 Rima Kasem | Telecom Engineer &amp; AI Researcher
+    </div>
+  </footer>
+
+  <script src="../script.js"></script>
+</body>
+</html>
