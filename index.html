@@ -323,6 +323,77 @@
 <p class="section-lead">Selected research systems, edge&ndash;cloud architectures, and engineering implementations.</p>
         
         <!-- NOTE: Replace or expand cards below when project files are sent -->
+        <article class="project-card">
+          <div class="paper-header">
+            <div class="project-header-badges">
+              <span class="status-pill status-done">&#8226; Completed &middot; 2026</span>
+              <span class="badge-navy">Edge&ndash;Cloud IoT &amp; AI</span>
+            </div>
+            <div class="project-header-actions">
+              <a href="https://github.com/rimakasem234-sudo/smart-park-sila" target="_blank" rel="noopener" class="btn btn-navy btn-sm">
+                GitHub Repo
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              </a>
+              <a href="https://ieeexplore.ieee.org/document/11764067" target="_blank" rel="noopener" class="btn btn-outline-navy btn-sm">
+                IEEE Paper
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              </a>
+              <!-- Uncomment after uploading Sila_Smart_Park_Architecture_Final_Compressed.pptx to docs/ on GitHub -->
+              <!--
+              <a href="https://github.com/rimakasem234-sudo/smart-park-sila/blob/main/docs/Sila_Smart_Park_Architecture_Final_Compressed.pptx" target="_blank" rel="noopener" class="btn btn-outline-navy btn-sm">
+                Presentation Deck
+              </a>
+              -->
+            </div>
+          </div>
+
+          <h3 class="paper-title">Smart Park &ldquo;I Giganti della Sila&rdquo; &mdash; Edge&ndash;Cloud IoT &amp; AI Platform</h3>
+          <p class="paper-authors">7-member team project &middot; University of Calabria</p>
+          <p class="paper-venue">Distributed Systems, Cloud and Edge Computing &amp; IoT Sensor Device Programming (A.Y. 2025/2026)</p>
+
+          <div class="paper-body-grid">
+            <div class="snapshot-box">
+              <span class="sub-label">PROJECT SNAPSHOT</span>
+              <div class="snap-grid">
+                <div>
+                  <span class="snap-key">SITE</span>
+                  <span class="snap-val">I Giganti della Sila</span>
+                </div>
+                <div>
+                  <span class="snap-key">TEAM</span>
+                  <span class="snap-val">7 Members &middot; UniCal</span>
+                </div>
+                <div>
+                  <span class="snap-key">HARDWARE</span>
+                  <span class="snap-val">EG5120 &middot; S6000U</span>
+                </div>
+                <div>
+                  <span class="snap-key">SIMULATION</span>
+                  <span class="snap-val">100 Tasks (81% Edge / 19% Cloud)</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="paper-details">
+              <ul class="clean-bullets">
+                <li><strong>RAG Park Assistant:</strong> Implemented a visitor Q&amp;A backend using Python, FastAPI, LangChain, ChromaDB, <code>sentence-transformers/all-MiniLM-L6-v2</code> embeddings, and <code>llama-3.3-70b-versatile</code> via Groq over 94 scraped JSON entries and 5 curated anchor documents.</li>
+                <li><strong>AWS IoT Components (Project Setup):</strong> Configured AWS IoT Core Rules Engine and Device Shadow for telemetry handling alongside DynamoDB chat logging (<code>smartpark_chats</code>, <code>eu-north-1</code>).</li>
+                <li><strong>Full Team Architecture:</strong> Integrated with the Robustel EG5120 gateway, S6000U sensor (Modbus RS-485), Node-RED, MQTTv5 over TLS, AWS IoT Greengrass v2, Random Forest trail-vibe classification, and an EDGE-CLOUD-SIM <code>TWO_TIER</code> simulation (threshold <code>0.4</code>; avg. latency <code>~205ms</code> Edge vs. <code>~2,193ms</code> Cloud).</li>
+              </ul>
+              <div class="tag-row">
+                <span class="tag-chip">Edge&ndash;Cloud IoT</span>
+                <span class="tag-chip">AWS IoT Core</span>
+                <span class="tag-chip">Greengrass v2</span>
+                <span class="tag-chip">RAG &amp; LangChain</span>
+                <span class="tag-chip">ChromaDB</span>
+                <span class="tag-chip">FastAPI</span>
+                <span class="tag-chip">Llama 3.3 70B</span>
+                <span class="tag-chip">Random Forest</span>
+                <span class="tag-chip">EDGE-CLOUD-SIM</span>
+              </div>
+            </div>
+          </div>
+        </article>
         <div class="project-compact-list">
           <div class="project-strip">
             <div class="project-strip-info">
