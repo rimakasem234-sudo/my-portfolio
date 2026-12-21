@@ -741,6 +741,33 @@ a {
   font-weight: 600;
 }
 
+/* Featured Project Card (matches Research paper-card styling) */
+.project-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 2rem;
+  box-shadow: var(--shadow-sm);
+  margin-bottom: 1.5rem;
+}
+
+.project-header-badges,
+.project-header-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.project-card .paper-body-grid {
+  margin-top: 0.25rem;
+}
+
+@media (max-width: 760px) {
+  .project-card {
+    padding: 1.4rem;
+  }
+}
 /* Projects Placeholder Strip */
 .project-compact-list {
   display: flex;
