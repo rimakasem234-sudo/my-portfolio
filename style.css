@@ -204,20 +204,9 @@ code {
   max-width: 780px;
 }
 
-.hero-pill {
-  display: inline-block;
-  padding: 0.42rem 1rem;
-  border-radius: 999px;
-  background: rgba(255, 255, 255, 0.12);
-  border: 1px solid rgba(255, 255, 255, 0.2);
-  color: #e2e8f0;
-  font-size: 0.85rem;
-  font-weight: 500;
-  margin-bottom: 1.25rem;
-}
-
+.hero-title,
 .hero h1 {
-  margin: 0 0 0.75rem;
+  margin: 0 0 0.85rem;
   font-size: clamp(2.4rem, 5vw, 3.6rem);
   font-weight: 800;
   letter-spacing: -0.03em;
@@ -225,7 +214,7 @@ code {
 }
 
 .typing-line {
-  margin: 0 0 2rem;
+  margin: 0 0 2.1rem;
   min-height: 1.8rem;
   font-size: clamp(1.05rem, 2.2vw, 1.3rem);
   color: #bfdbfe;
@@ -466,13 +455,14 @@ code {
 }
 
 /* =========================================================
-   About
+   About (with Animated Network Globe)
    ========================================================= */
 
 .about-card {
   display: grid;
-  grid-template-columns: 1.55fr 1fr;
-  gap: 2rem;
+  grid-template-columns: 1.4fr 330px;
+  gap: 2.25rem;
+  align-items: center;
   background: var(--bg);
   border: 1px solid var(--border);
   border-radius: var(--radius-lg);
@@ -481,47 +471,40 @@ code {
 }
 
 .about-text p {
-  margin: 0 0 0.9rem;
+  margin: 0 0 0.95rem;
   color: var(--text-muted);
   font-size: 1rem;
-  line-height: 1.7;
+  line-height: 1.72;
 }
 
 .about-text p:last-child {
   margin-bottom: 0;
 }
 
-.about-highlights {
+.about-visual-card {
+  position: relative;
   display: flex;
-  flex-direction: column;
-  gap: 0.9rem;
-  border-left: 2px solid var(--blue-border);
-  padding-left: 1.5rem;
+  align-items: center;
   justify-content: center;
+  width: 100%;
+  max-width: 330px;
+  aspect-ratio: 1 / 1;
+  margin: 0 auto;
+  border-radius: var(--radius-lg);
+  background: radial-gradient(circle at 35% 30%, #1d4ed8 0%, #13295c 52%, #091533 100%);
+  border: 1px solid rgba(96, 165, 250, 0.25);
+  box-shadow: 0 14px 32px rgba(15, 31, 69, 0.16);
+  overflow: hidden;
 }
 
-.highlight-item {
-  display: flex;
-  flex-direction: column;
-  gap: 0.15rem;
-}
-
-.highlight-label {
-  font-size: 0.74rem;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
-  color: var(--text-soft);
-}
-
-.highlight-value {
-  font-size: 0.94rem;
-  font-weight: 600;
-  color: var(--navy);
+#globe-canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
 }
 
 /* =========================================================
-   Education
+   Education (Clean Cards — No Left Border Line)
    ========================================================= */
 
 .edu-list {
@@ -533,7 +516,6 @@ code {
 .edu-card {
   background: var(--surface);
   border: 1px solid var(--border);
-  border-left: 4px solid var(--navy-mid);
   border-radius: var(--radius-lg);
   padding: 1.9rem 2rem;
   box-shadow: var(--shadow-sm);
@@ -552,11 +534,29 @@ code {
   margin-bottom: 1.35rem;
 }
 
+.edu-title-wrap {
+  flex: 1;
+  min-width: 0;
+}
+
+.edu-title-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 1rem;
+  margin-bottom: 0.45rem;
+}
+
 .edu-degree {
   margin: 0 0 0.45rem;
   font-size: 1.24rem;
   font-weight: 700;
   color: var(--navy);
+}
+
+.edu-title-row .edu-degree {
+  margin-bottom: 0;
 }
 
 .edu-meta {
@@ -639,11 +639,11 @@ code {
   border-radius: var(--radius-md);
   padding: 1.55rem;
   box-shadow: var(--shadow-sm);
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
 }
 
 .cert-card:hover {
-  transform: translateY(-3px);
+  transform: translateY(-4px);
   box-shadow: var(--shadow-md);
 }
 
@@ -1158,11 +1158,8 @@ a.contact-card:hover {
     grid-template-columns: 1fr;
   }
 
-  .about-highlights {
-    border-left: none;
-    border-top: 2px solid var(--blue-border);
-    padding-left: 0;
-    padding-top: 1.25rem;
+  .about-visual-card {
+    max-width: 290px;
   }
 
   .coursework-grid,
