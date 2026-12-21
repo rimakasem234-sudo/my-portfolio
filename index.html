@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rima Kasem | Telecom Engineer &amp; AI Researcher</title>
+  <meta name="description" content="Academic and engineering portfolio of Rima Kasem — Telecommunications Engineer specializing in Edge-Cloud IoT, Digital Twins, AI Agents &amp; RAG, SDN, and UI/UX Design." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#hero" class="brand" aria-label="Rima Kasem Home">
+        <span class="brand-first">Rima</span><span class="brand-last">Kasem</span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#research">Research</a>
+        <a href="#projects">Projects</a>
+        <a href="#uiux">UI/UX</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+      <canvas id="hero-canvas" aria-hidden="true"></canvas>
+      <div class="hero-scrim" aria-hidden="true"></div>
+
+      <div class="container hero-content">
+        <h1 class="hero-title">Telecom Engineer</h1>
+        <p class="hero-typing-wrap" aria-live="polite">
+          <span id="typedText"></span><span class="cursor" aria-hidden="true">|</span>
+        </p>
+
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-white">Explore Projects</a>
+          <a href="https://ieeexplore.ieee.org/document/11764067" target="_blank" rel="noopener" class="btn btn-outline-light">
+            IEEE SWC 2026 Paper
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+          </a>
+        </div>
+
+        <div class="hero-socials">
+          <a href="https://www.linkedin.com/in/rima-kasem-5a6754287/" target="_blank" rel="noopener" class="social-icon" aria-label="LinkedIn">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+          </a>
+          <a href="https://github.com/rimakasem234-sudo" target="_blank" rel="noopener" class="social-icon" aria-label="GitHub">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+          </a>
+          <a href="https://www.behance.net/rimakasem" target="_blank" rel="noopener" class="social-icon social-behance" aria-label="Behance">
+            <span>B&#275;</span>
+          </a>
+          <a href="mailto:rima.kasem234@gmail.com" class="social-icon" aria-label="Email">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section class="section about-section" id="about">
+      <div class="container">
+        <span class="section-kicker">PROFILE</span>
+        <h2 class="section-title">About Me</h2>
+
+        <div class="about-grid">
+          <div class="about-text">
+            <p>
+              I am Rima Kasem, a Master's student in Telecommunications Engineering
+              (Smart Sensing, Computing and Networking) at the University of Calabria,
+              Italy, with a BSc in Telecommunications Engineering from the University of
+              Latakia, Syria.
+            </p>
+            <p>
+              My research interests include Edge–Cloud IoT architectures, Digital Twins,
+              AI Agents &amp; RAG, Generative TinyML, Context-Aware Wearable Systems, and SDN.
+            </p>
+            <p>
+              I have 3+ years of experience in Python development and 2 years in
+              cross-platform mobile development with Flutter, complemented by strong
+              visual communication skills in UI/UX and brand identity design. I published
+              <em>"An Edge-Cloud Digital Twin Platform for Intelligent Smart Park Services"</em>
+              in the proceedings of the 2026 IEEE Smart World Congress (SWC) —
+              <a class="inline-link" href="https://ieeexplore.ieee.org/document/11764067" target="_blank" rel="noopener">IEEE Xplore</a>
+              |
+              <a class="inline-link mono-link" href="https://doi.org/10.1109/SWC69865.2026.11764067" target="_blank" rel="noopener">DOI: 10.1109/SWC69865.2026.11764067</a>.
+            </p>
+
+            <div class="phd-callout">
+              <span class="phd-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v4l2.5 2.5"/></svg>
+              </span>
+              <span>Looking for a PhD position starting from <strong>November 2027</strong>.</span>
+            </div>
+          </div>
+
+          <div class="about-visual-card">
+            <canvas id="globe-canvas" aria-label="Animated global wireless network globe with interconnected Wi-Fi signals"></canvas>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Section (kept as approved) -->
+    <section class="section section-alt" id="education">
+      <div class="container">
+        <span class="section-kicker">ACADEMIC BACKGROUND</span>
+        <h2 class="section-title">Education</h2>
+
+        <div class="timeline-stack">
+          <article class="edu-card">
+            <div class="edu-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+            </div>
+            <div class="edu-body">
+              <h3>MSc in Telecommunications Engineering</h3>
+              <div class="edu-meta">
+                <span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M5 21V7l8-4v18M19 21V11l-6-4"/></svg>
+                  University of Calabria
+                </span>
+                <span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                  Sep 2025 – Oct 2027 (expected)
+                </span>
+                <span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                  Rende, Italy
+                </span>
+              </div>
+              <p class="edu-note">Curriculum: Smart Sensing, Computing and Networking.</p>
+
+              <span class="sub-label">SELECTED COURSEWORK</span>
+              <div class="course-grid course-grid-3">
+                <div class="course-item">
+                  <span>Distributed Systems and Cloud/Edge Computing</span>
+                  <span class="grade-pill">30/30</span>
+                </div>
+                <div class="course-item">
+                  <span>IoT Sensor Device Programming</span>
+                  <span class="grade-pill">30 cum laude</span>
+                </div>
+                <div class="course-item">
+                  <span>Simulation and Performance Optimization</span>
+                  <span class="grade-pill">30/30</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="edu-card">
+            <div class="edu-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+            </div>
+            <div class="edu-body">
+              <h3>BSc in Telecommunications Engineering</h3>
+              <div class="edu-meta">
+                <span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M5 21V7l8-4v18M19 21V11l-6-4"/></svg>
+                  University of Latakia
+                </span>
+                <span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                  2016 – 2021
+                </span>
+                <span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                  Latakia, Syria
+                </span>
+              </div>
+
+              <span class="sub-label">SELECTED COURSEWORK</span>
+              <div class="course-grid course-grid-3">
+                <div class="course-item"><span>Wireless Sensor Networks</span></div>
+                <div class="course-item"><span>Network Security</span></div>
+                <div class="course-item"><span>Programming and Networks Management</span></div>
+                <div class="course-item"><span>Artificial Intelligence (AI)</span></div>
+                <div class="course-item"><span>Digital Processing of Image and Audio</span></div>
+                <div class="course-item"><span>Microprocessors and Microcontrollers</span></div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certifications Section (kept as approved) -->
+    <section class="section" id="certifications">
+      <div class="container">
+        <span class="section-kicker">CONTINUOUS LEARNING</span>
+        <h2 class="section-title">Certifications</h2>
+
+        <div class="card-grid-3">
+          <article class="cert-card">
+            <div class="cert-top">
+              <div class="cert-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+              </div>
+              <span class="status-pill status-progress">&#8226; In Progress</span>
+            </div>
+            <h3>Python for Data Science, AI &amp; Development</h3>
+            <p class="cert-org">Coursera (IBM)</p>
+            <div class="cert-footer">Data Science &amp; AI Track</div>
+          </article>
+
+          <article class="cert-card">
+            <div class="cert-top">
+              <div class="cert-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"/></svg>
+              </div>
+              <span class="status-pill status-done">&#8226; Completed 2022</span>
+            </div>
+            <h3>Basics of E-Services Course</h3>
+            <p class="cert-org">Albalasmeh Business Company LTD – UK</p>
+            <div class="cert-footer">Digital Services</div>
+          </article>
+
+          <article class="cert-card">
+            <div class="cert-top">
+              <div class="cert-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="16" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/></svg>
+              </div>
+              <span class="status-pill status-done">&#8226; Completed 2021</span>
+            </div>
+            <h3>Website Design</h3>
+            <p class="cert-org">University of Latakia</p>
+            <div class="cert-footer">Web Design Foundations</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Research & Publications (current snapshot — awaiting user's updated details) -->
+    <section class="section section-alt" id="research">
+      <div class="container">
+        <span class="section-kicker">PEER-REVIEWED OUTPUT</span>
+        <h2 class="section-title">Research &amp; Publications</h2>
+
+        <!-- NOTE: Temporary snapshot preserved from current site until full Research details are sent -->
+        <article class="paper-card">
+          <div class="paper-header">
+            <span class="badge-navy">&#8226; Conference Paper · 2026</span>
+            <a href="https://ieeexplore.ieee.org/document/11764067" target="_blank" rel="noopener" class="btn btn-navy btn-sm">
+              IEEE Xplore
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            </a>
+          </div>
+
+          <h3 class="paper-title">An Edge-Cloud Digital Twin Platform for Intelligent Smart Park Services</h3>
+          <p class="paper-authors">Multi-author conference paper · Research group of Prof. Giancarlo Fortino, University of Calabria</p>
+          <p class="paper-venue">Published in the proceedings of the 2026 IEEE Smart World Congress (SWC)</p>
+
+          <div class="paper-body-grid">
+            <div class="snapshot-box">
+              <span class="sub-label">PUBLICATION SNAPSHOT</span>
+              <div class="snap-grid">
+                <div>
+                  <span class="snap-key">VENUE</span>
+                  <span class="snap-val">IEEE SWC 2026</span>
+                </div>
+                <div>
+                  <span class="snap-key">TESTBED</span>
+                  <span class="snap-val">I Giganti della Sila</span>
+                </div>
+                <div>
+                  <span class="snap-key">ARCHITECTURE</span>
+                  <span class="snap-val">4-Layer Edge-Cloud</span>
+                </div>
+                <div>
+                  <span class="snap-key">TYPE</span>
+                  <span class="snap-val">Peer-Reviewed</span>
+                </div>
+              </div>
+              <div class="doi-bar">
+                <span class="doi-text">DOI: 10.1109/SWC69865.2026.11764067</span>
+                <button type="button" class="copy-chip" data-copy="10.1109/SWC69865.2026.11764067">Copy DOI</button>
+              </div>
+            </div>
+
+            <div class="paper-details">
+              <ul class="clean-bullets">
+                <li>Co-designed a four-layer edge-cloud Digital Twin architecture deployed for the "I Giganti della Sila" state reserve in Calabria, Italy.</li>
+                <li>Integrated industrial edge gateways (Robustel EG5120) and environmental sensor nodes (S6000U) via an Eclipse Mosquitto MQTT publish/subscribe fabric.</li>
+                <li>Synchronized physical park states with central Eclipse Ditto twins, InfluxDB time-series storage, and Grafana real-time telemetry dashboards.</li>
+                <li>Supported ML-based trail recommendations, acoustic sentiment analysis, and privacy-by-design visitor flow analytics.</li>
+              </ul>
+              <div class="tag-row">
+                <span class="tag-chip">Digital Twin</span>
+                <span class="tag-chip">Eclipse Ditto</span>
+                <span class="tag-chip">MQTT</span>
+                <span class="tag-chip">Node-RED</span>
+                <span class="tag-chip">InfluxDB</span>
+                <span class="tag-chip">Grafana</span>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Featured Projects (placeholder kept intact — awaiting user's updated project files) -->
+    <section class="section" id="projects">
+      <div class="container">
+        <span class="section-kicker">SELECTED ENGINEERING &amp; RESEARCH WORK</span>
+        <h2 class="section-title">Featured Projects</h2>
+        <p class="section-lead">Detailed case studies and project pages will be linked here once finalized.</p>
+
+        <!-- NOTE: Replace or expand cards below when project files are sent -->
+        <div class="project-compact-list">
+          <div class="project-strip">
+            <div class="project-strip-info">
+              <span class="status-pill status-progress">&#8226; Proposal Approved</span>
+              <h3>I2C MITM &amp; HMAC Defense</h3>
+            </div>
+            <div class="tag-row">
+              <span class="tag-chip">ESP32</span>
+              <span class="tag-chip">LM75 (I2C)</span>
+              <span class="tag-chip">RP2040 Pico</span>
+              <span class="tag-chip">HMAC</span>
+              <span class="tag-chip">PulseView</span>
+              <span class="tag-chip">Python</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- UI/UX Section (kept intact for review) -->
+    <section class="section section-alt" id="uiux">
+      <div class="container">
+        <span class="section-kicker">VISUAL DESIGN &amp; BRANDING</span>
+        <h2 class="section-title">UI/UX &amp; Visual Identity</h2>
+
+        <div class="card-grid-2">
+          <article class="design-card">
+            <span class="card-kicker">CORPORATE BRAND IDENTITY</span>
+            <h3>Softech Software LLC</h3>
+            <p>
+              Designed the complete visual identity for a software engineering firm,
+              crafting a geometric monogram combining square code brackets ([]) with the
+              negative space of the letter "S", alongside brand color palettes, stationery,
+              and corporate signage.
+            </p>
+            <a href="https://www.behance.net/rimakasem" target="_blank" rel="noopener" class="btn btn-outline-navy btn-sm">
+              View on Behance
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            </a>
+          </article>
+
+          <article class="design-card">
+            <span class="card-kicker">PRODUCT UI/UX &amp; PRINT</span>
+            <h3>Al Ghadir RO Visual System</h3>
+            <p>
+              Designed the end-to-end mobile interface for field agents alongside CMYK
+              print-ready promotional flyers and corporate business cards, ensuring visual
+              consistency across digital and physical touchpoints.
+            </p>
+            <a href="#projects" class="btn btn-outline-navy btn-sm">
+              View Project Details &#8594;
+            </a>
+          </article>
+        </div>
+
+        <div class="center-action">
+          <a href="https://www.behance.net/rimakasem" target="_blank" rel="noopener" class="btn btn-navy">
+            Explore Full Portfolio on Behance
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Simplified Skills Section -->
+    <section class="section" id="skills">
+      <div class="container">
+        <span class="section-kicker">CORE COMPETENCIES</span>
+        <h2 class="section-title">Skills</h2>
+
+        <div class="skills-grid">
+          <div class="skill-card">
+            <h3>Networking &amp; IoT</h3>
+            <div class="skill-pills">
+              <span>Edge-Cloud &amp; Digital Twins</span>
+              <span>MQTT &amp; Node-RED</span>
+              <span>ESP32 &amp; Sensors</span>
+              <span>SDN</span>
+              <span>IoT Security</span>
+              <span>Wi-Fi CSI</span>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <h3>AI &amp; Data Science</h3>
+            <div class="skill-pills">
+              <span>Python</span>
+              <span>Machine Learning</span>
+              <span>RAG &amp; LLMs</span>
+              <span>Data Analytics</span>
+              <span>InfluxDB &amp; Grafana</span>
+              <span>MATLAB</span>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <h3>Software &amp; Mobile</h3>
+            <div class="skill-pills">
+              <span>Flutter &amp; Dart</span>
+              <span>Firebase</span>
+              <span>Git &amp; GitHub</span>
+              <span>HTML, CSS &amp; JS</span>
+              <span>REST APIs</span>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <h3>UI/UX &amp; Design</h3>
+            <div class="skill-pills">
+              <span>Figma</span>
+              <span>Adobe Photoshop</span>
+              <span>Adobe Illustrator</span>
+              <span>After Effects</span>
+              <span>UI/UX Design</span>
+              <span>Brand Identity</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section (kept as approved) -->
+    <section class="section section-alt" id="contact">
+      <div class="container">
+        <span class="section-kicker">COLLABORATION &amp; PHD INQUIRIES</span>
+        <h2 class="section-title">Get In Touch</h2>
+        <p class="section-lead">
+          Open to research collaborations and funded PhD opportunities starting from November 2027.
+        </p>
+
+        <div class="contact-grid">
+          <a href="mailto:rima.kasem234@gmail.com" class="contact-card">
+            <span class="contact-icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+            </span>
+            <div>
+              <span class="contact-label">EMAIL</span>
+              <span class="contact-value">rima.kasem234@gmail.com</span>
+            </div>
+          </a>
+
+          <a href="https://www.linkedin.com/in/rima-kasem-5a6754287/" target="_blank" rel="noopener" class="contact-card">
+            <span class="contact-icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+            </span>
+            <div>
+              <span class="contact-label">LINKEDIN</span>
+              <span class="contact-value">rima-kasem-5a6754287</span>
+            </div>
+          </a>
+
+          <a href="https://github.com/rimakasem234-sudo" target="_blank" rel="noopener" class="contact-card">
+            <span class="contact-icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+            </span>
+            <div>
+              <span class="contact-label">GITHUB</span>
+              <span class="contact-value">rimakasem234-sudo</span>
+            </div>
+          </a>
+
+          <a href="https://www.behance.net/rimakasem" target="_blank" rel="noopener" class="contact-card">
+            <span class="contact-icon" aria-hidden="true">
+              <span class="behance-mini">B&#275;</span>
+            </span>
+            <div>
+              <span class="contact-label">BEHANCE</span>
+              <span class="contact-value nowrap-email">behance.net/rimakasem</span>
+            </div>
+          </a>
+
+          <div class="contact-card contact-card-static">
+            <span class="contact-icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </span>
+            <div>
+              <span class="contact-label">LOCATION</span>
+              <span class="contact-value">Rende, Calabria, Italy</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-actions">
+          <a href="https://mail.google.com/mail/?view=cm&to=rima.kasem234@gmail.com" target="_blank" rel="noopener" class="btn btn-navy">
+            Send Email via Gmail
+          </a>
+          <button type="button" class="btn btn-outline-navy" id="copyEmailBtn" data-copy="rima.kasem234@gmail.com">
+            Copy Email Address
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Rima Kasem. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Scroll to top button -->
+  <button type="button" class="scroll-top" id="scrollTop" aria-label="Scroll back to top">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
+
+  <!-- Toast feedback -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
