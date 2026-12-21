@@ -683,3 +683,37 @@ document.addEventListener("DOMContentLoaded", () => {
     renderGlobe();
   }
 });
+// Project Details Modal Controls
+document.querySelectorAll('[data-open-modal]').forEach((btn) => {
+  btn.addEventListener('click', () => {
+    const modal = document.getElementById(btn.getAttribute('data-open-modal'));
+    if (modal) {
+      modal.hidden = false;
+      document.body.style.overflow = 'hidden';
+    }
+  });
+});
+
+document.querySelectorAll('.project-modal-backdrop').forEach((backdrop) => {
+  const closeModal = () => {
+    backdrop.hidden = true;
+    document.body.style.overflow = '';
+  };
+
+  backdrop.querySelectorAll('[data-close-modal]').forEach((el) => {
+    el.addEventListener('click', closeModal);
+  });
+
+  backdrop.addEventListener('click', (e) => {
+    if (e.target === backdrop) closeModal();
+  });
+});
+
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape') {
+    document.querySelectorAll('.project-modal-backdrop:not([hidden])').forEach((backdrop) => {
+      backdrop.hidden = true;
+    });
+    document.body.style.overflow = '';
+  }
+});
