@@ -436,7 +436,56 @@
     </div>
   </div>
 </article>
-        
+
+        <article class="project-card project-card-split project-green">
+  <button
+    type="button"
+    class="project-visual"
+    data-open-modal="modal-hotels-price-discrimination"
+    aria-label="Open Hotels.com Price Discrimination Analysis details and enlarge overview diagram"
+  >
+    <img
+      src="images/hotels-milan-overview.png"
+      alt="Hotels.com Milan International Price Discrimination pipeline and empirical findings overview"
+      loading="lazy"
+    />
+  </button>
+
+  <div class="project-content">
+    <div class="project-header-badges">
+      <span class="status-pill status-green">&bull; Completed &middot; 2026</span>
+      <span class="badge-navy-soft">Digital Economics &amp; Econometrics</span>
+    </div>
+
+    <h3 class="project-title">Hotels.com Price Discrimination Analysis</h3>
+    <p class="project-summary">
+      Empirical study testing international price discrimination across 130 identical Milan hotels in 6 EU VPN markets (N = 780). Combines a custom Playwright multi-country scraper (single 33-minute window, ECB FX standardization, Haversine distances) with Stata 19 paired <em>t</em>-tests and hotel-clustered OLS regressions—identifying a statistically significant +0.71% Western EU gap driven mainly by Italy (+1.52% vs. Bulgaria).
+    </p>
+
+    <div class="tag-row">
+      <span class="tag-chip">Python</span>
+      <span class="tag-chip">Playwright</span>
+      <span class="tag-chip">Stata 19</span>
+      <span class="tag-chip">OLS Regression</span>
+      <span class="tag-chip">Clustered SEs</span>
+      <span class="tag-chip">Paired t-Test</span>
+      <span class="tag-chip">Panel Data</span>
+      <span class="tag-chip">VPN Scraping</span>
+    </div>
+
+    <div class="project-card-footer">
+      <button
+        type="button"
+        class="btn btn-navy btn-sm"
+        data-open-modal="modal-hotels-price-discrimination"
+        aria-haspopup="dialog"
+      >
+        Details
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+      </button>
+    </div>
+  </div>
+</article>
         <!-- Compact Projects List -->
         <div class="project-compact-list">
           <article class="project-compact-card">
@@ -772,6 +821,49 @@
     </ul>
     <div class="project-modal-actions">
       <a href="https://github.com/rimakasem234-sudo/Al-Ghadir-RO-Logistics-App" target="_blank" rel="noopener noreferrer" class="btn btn-navy btn-sm">View on GitHub</a>
+      <button type="button" class="btn btn-outline-navy btn-sm" data-close-modal>Close</button>
+    </div>
+  </div>
+</div>
+
+  <div class="project-modal-backdrop" id="modal-hotels-price-discrimination" role="dialog" aria-modal="true" aria-labelledby="modal-hotels-title" hidden>
+  <div class="project-modal">
+    <button type="button" class="project-modal-close" data-close-modal aria-label="Close details">&times;</button>
+
+    <div class="project-header-badges">
+      <span class="status-pill status-green">&bull; Completed &middot; 2026</span>
+      <span class="badge-navy-soft">Digital Economics &amp; Econometrics</span>
+    </div>
+
+    <h3 class="project-title" id="modal-hotels-title">Hotels.com Price Discrimination Analysis (Milan)</h3>
+    <p class="project-summary">
+      Controlled 6-country VPN scraping pipeline and hotel-clustered econometric study (N = 780 observations across 130 identical hotels).
+    </p>
+
+    <div class="project-modal-diagram">
+      <img
+        src="images/hotels-milan-overview.png"
+        alt="Hotels.com Milan International Price Discrimination pipeline and empirical findings overview"
+      />
+    </div>
+
+    <ul class="clean-bullets">
+      <li><strong>Multi-VPN Scraper (<code>scraper.py</code>):</strong> Automated Playwright + Chromium collector using isolated browser profiles per country across Western EU (Italy, France, Germany) and Eastern EU (Hungary, Romania, Bulgaria) within a single 33-minute window on 9 Dec 2026 (stay: 25 Jan – 1 Feb 2027, 7 nights).</li>
+      <li><strong>Data Harmonization &amp; Validation:</strong> Matched identical <code>ota_id</code> hotels via <code>--ref</code>, standardized HUF/RON prices to EUR using 9 Dec 2026 ECB rates, computed Haversine distances to Duomo and Milano Centrale, and verified 0 duplicates and 0 missing prices (708 rated rows across 118 hotels for OLS).</li>
+      <li><strong>Paired vs. Unpaired <em>t</em>-Tests:</strong> Both find the same <strong>+&euro;6.78</strong> Western&ndash;Eastern gap, but pairing each hotel with itself removes cross-hotel noise—shrinking standard error 43&times; (&euro;74.08 &rarr; &euro;1.72) and pushing <em>p</em> from <code>0.9271</code> to <code>0.0001</code> (<em>t</em> = 3.93).</li>
+      <li><strong>Extended OLS &amp; Mechanism (<code>R&sup2; = 0.5974</code>):</strong> With <code>vce(cluster hotel_id)</code>, significant predictors are Western EU (<strong>+0.71%</strong>, <em>p</em> = 0.015), stars (+30.35%/star), guest rating (+6.89%/pt), Duomo distance (&minus;12.82%/km), and free cancellation (+20.01%). Country dummies show uniform EUR pricing on 98/130 hotels (75.4%), with Italy driving the gap (<strong>+1.52%</strong> vs. Bulgaria, <em>p</em> &lt; 0.001).</li>
+    </ul>
+
+    <div class="project-modal-actions">
+      <a
+        href="https://github.com/rimakasem234-sudo/hotels-com-price-discrimination"
+        target="_blank"
+        rel="noopener"
+        class="btn btn-navy btn-sm"
+      >
+        View on GitHub
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+      </a>
       <button type="button" class="btn btn-outline-navy btn-sm" data-close-modal>Close</button>
     </div>
   </div>
