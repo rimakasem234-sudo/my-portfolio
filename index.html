@@ -907,6 +907,81 @@
     </div>
   </div>
 </div>
+
+  <div
+  class="project-modal-backdrop"
+  id="modal-wifi-csi"
+  role="dialog"
+  aria-modal="true"
+  aria-labelledby="modal-wifi-csi-title"
+  hidden
+>
+  <div class="project-modal">
+    <div class="project-modal-head">
+      <div>
+        <div>
+          <span class="status-pill status-green">Synthetic Eval</span>
+          <span class="badge-navy-soft">Networking &amp; ML</span>
+        </div>
+        <h3 class="project-title" id="modal-wifi-csi-title">
+          Precision GPS-Free Indoor Localization (RSSI / Wi-Fi CSI)
+        </h3>
+      </div>
+      <button
+        type="button"
+        class="project-modal-close"
+        data-close-modal
+        aria-label="Close modal"
+      >
+        &times;
+      </button>
+    </div>
+
+    <p class="project-summary">
+      Decoupled three-layer indoor localization system built around MQTT (port 1883) over a 40 m&sup2; room layout sampled on a 0.5 m grid. All reported metrics below are validated on physics-based synthetic data while physical gateway synchronization and field data collection remain planned next steps.
+    </p>
+
+    <figure class="project-modal-figure">
+      <img
+        src="images/wifi-csi-overview.png"
+        alt="System overview diagram for Precision GPS-Free Indoor Localization using Wi-Fi CSI and MQTT"
+        class="project-modal-diagram"
+      />
+    </figure>
+
+    <ul class="project-modal-list">
+      <li>
+        <strong>Architecture &amp; Sensing Setup:</strong> ESP32-C5 end-node transmitter, 3 Raspberry Pi gateways with Nexmon CSI firmware (802.11ac baseline, 20 MHz bandwidth, 56 active subcarriers), and a central Python inference server communicating via MQTT on port 1883.
+      </li>
+      <li>
+        <strong>Feature Pipeline:</strong> Extracts 336 CSI amplitude and phase features (RSSI excluded) for coordinate regression, serialized alongside the scaler and feature column metadata in <code>localization_model.pkl</code> via <code>joblib</code>.
+      </li>
+      <li>
+        <strong>Core Scripts:</strong> <code>generate_realistic_dataset.py</code> (synthetic dataset generation), <code>pi_csi_publisher.py</code> (Nexmon CSI stream parsing), <code>csi_collector.py</code> (MQTT synchronization), <code>train_model.py</code> (kNN &amp; Random Forest training with scikit-learn), and <code>live_inference.py</code> (real-time tracking).
+      </li>
+      <li>
+        <strong>Synthetic Evaluation (480 samples, 12 grid points):</strong> On stratified 80/20 splits, kNN achieved 0.0000 m mean error and Random Forest 0.0451 m. Under 12-fold Leave-One-Grid-Point-Out (GroupKFold) cross-validation, kNN achieved 0.9667 m and Random Forest 1.0898 m mean error.
+      </li>
+      <li>
+        <strong>Repository Assets &amp; Roadmap:</strong> Organized across <code>data</code>, <code>docs</code>, <code>models</code>, and <code>test</code> directories with analysis plots (<code>grid_topology.png</code>, <code>csi_amplitude_profile.png</code>, and <code>model_comparison.png</code>). Next steps cover real gateway synchronization, field testing, and exploring IEEE 802.11az for higher-precision ranging.
+      </li>
+    </ul>
+
+    <div class="project-modal-actions">
+      <a
+        class="btn btn-navy btn-sm"
+        href="https://github.com/rimakasem234-sudo/Precision-GPS-Free-Indoor-Localization-RSSI-Wi-Fi-CSI"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        View on GitHub
+      </a>
+      <button type="button" class="btn btn-navy btn-sm" data-close-modal>
+        Close
+      </button>
+    </div>
+  </div>
+</div>
   <script src="script.js"></script>
 </body>
 </html>
