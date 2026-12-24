@@ -485,6 +485,47 @@
     </div>
   </div>
 </article>
+        <article class="project-card project-card-split project-sky">
+  <button
+    type="button"
+    class="project-visual"
+    data-open-modal="modal-wifi-csi"
+    aria-label="Open details for Precision GPS-Free Indoor Localization (RSSI / Wi-Fi CSI)"
+  >
+    <img
+      src="images/wifi-csi-overview.png"
+      alt="Three-layer MQTT Wi-Fi CSI indoor localization architecture showing an ESP32-C5 node, 3 Raspberry Pi gateways, and a central Python ML server"
+    />
+  </button>
+
+  <div class="project-content">
+    <div>
+      <span class="status-pill status-green">Synthetic Eval</span>
+      <span class="badge-navy-soft">Networking &amp; ML</span>
+    </div>
+
+    <h3 class="project-title">Precision GPS-Free Indoor Localization (RSSI / Wi-Fi CSI)</h3>
+
+    <p class="project-summary">
+      Three-layer MQTT-based indoor positioning pipeline combining an ESP32-C5 transmitter, 3 Raspberry Pi gateways running Nexmon CSI (802.11ac, 20 MHz, 56 active subcarriers), and a Python ML server processing 336 CSI amplitude and phase features (RSSI excluded). Currently evaluated on a physics-based synthetic dataset (480 samples, 12 grid points) before physical field deployment.
+    </p>
+
+    <div class="tag-row">
+      <span class="tag-chip">Python</span>
+      <span class="tag-chip">MQTT</span>
+      <span class="tag-chip">scikit-learn</span>
+      <span class="tag-chip">Nexmon CSI</span>
+      <span class="tag-chip">ESP32-C5</span>
+      <span class="tag-chip">Raspberry Pi</span>
+    </div>
+
+    <div>
+      <button type="button" class="btn btn-navy btn-sm" data-open-modal="modal-wifi-csi">
+        Details
+      </button>
+    </div>
+  </div>
+</article>
         <!-- Compact Projects List -->
         <div class="project-compact-list">
           <article class="project-compact-card">
