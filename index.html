@@ -527,24 +527,48 @@
     </div>
   </div>
 </article>
-        <!-- Compact Projects List -->
-        <div class="project-compact-list">
-          <article class="project-compact-card">
-            <div class="project-compact-top">
-              <span class="status-pill status-amber">&bull; Proposal Approved</span>
-            </div>
-            <h3 class="project-compact-title">I2C MITM &amp; HMAC Defense</h3>
-            <div class="tag-row">
-              <span class="tag-chip">ESP32</span>
-              <span class="tag-chip">LM75 (I2C)</span>
-              <span class="tag-chip">RP2040 Pico</span>
-              <span class="tag-chip">HMAC</span>
-              <span class="tag-chip">PulseView</span>
-              <span class="tag-chip">Python</span>
-            </div>
-          </article>
-        </div>
-      </div>
+
+        <article class="project-card project-card-split project-amber">
+  <button
+    type="button"
+    class="project-visual"
+    data-open-modal="modal-i2c-mitm"
+    aria-label="Open details for I2C MITM & HMAC Defense"
+  >
+    <img
+      src="images/i2c-defense-cover.png"
+      alt="I2C bus MITM defense architecture showing ESP32 nodes, LM75 sensor, RP2040 Pico attacker, cryptographic shield, and cooling fan"
+    />
+  </button>
+
+  <div class="project-content">
+    <div class="project-header-badges">
+      <span class="status-pill status-amber">&bull; Ongoing &middot; 2027</span>
+      <span class="badge-navy-soft">IoT Security</span>
+    </div>
+
+    <h3 class="project-title">I2C MITM &amp; HMAC Defense</h3>
+
+    <p class="project-summary">
+      Hardware IoT security project targeting Man-in-the-Middle attacks on the physical I2C bus of a smart rack cooling system. Evaluates an inline RP2040 Pico attacker (listen, modify, replay, pre-play, delay/drop) against lightweight HMAC authentication (counter vs. nonce challenge) and a fail-safe cooling policy. Proposal completed; hardware implementation planned for 2027.
+    </p>
+
+    <div class="tag-row">
+      <span class="tag-chip">ESP32</span>
+      <span class="tag-chip">LM75 (I2C)</span>
+      <span class="tag-chip">RP2040 Pico</span>
+      <span class="tag-chip">HMAC</span>
+      <span class="tag-chip">PulseView</span>
+      <span class="tag-chip">Python</span>
+    </div>
+
+    <div class="project-card-footer">
+      <button type="button" class="btn btn-navy btn-sm" data-open-modal="modal-i2c-mitm">
+        Details &rarr;
+      </button>
+    </div>
+  </div>
+</article>
     </section>
 
     <!-- UI/UX & Visual Identity Section -->
@@ -979,6 +1003,78 @@
         View on GitHub
       </a>
       <button type="button" class="btn btn-navy btn-sm" data-close-modal>
+        Close
+      </button>
+    </div>
+  </div>
+</div>
+
+  <div
+  class="project-modal-backdrop"
+  id="modal-i2c-mitm"
+  role="dialog"
+  aria-modal="true"
+  aria-labelledby="modal-i2c-title"
+  hidden
+>
+  <div class="project-modal">
+    <div class="project-modal-head">
+      <div>
+        <div class="project-header-badges">
+          <span class="status-pill status-amber">&bull; Ongoing &middot; 2027</span>
+          <span class="badge-navy-soft">IoT Security</span>
+        </div>
+        <h3 class="project-title" id="modal-i2c-title">
+          I2C Bus MITM &amp; Lightweight Defense
+        </h3>
+      </div>
+      <button
+        type="button"
+        class="project-modal-close"
+        data-close-modal
+        aria-label="Close modal"
+      >
+        &times;
+      </button>
+    </div>
+
+    <p class="project-summary">
+      Physical-layer I2C bus security architecture for a smart rack cooling system. The project proposal is complete (17 Dec 2026), and hardware prototyping with latency measurements is scheduled for 2027.
+    </p>
+
+    <figure class="project-modal-figure">
+      <img
+        src="images/i2c-defense-cover.png"
+        alt="I2C MITM defense hardware setup with ESP32 nodes, RP2040 Pico attacker, relay, and cooling fan"
+        class="project-modal-diagram"
+      />
+    </figure>
+
+    <ul class="project-modal-list">
+      <li>
+        <strong>Hardware Architecture:</strong> LM75 temperature sensor (<code>0x48</code>), dual-I2C ESP32 sensor node (with USB ground-truth logging), ESP32 controller driving a relay and cooling fan (<code>ON &gt; 30 &deg;C</code>, <code>OFF &lt; 28 &deg;C</code>, <code>Timeout &rarr; ON</code>).
+      </li>
+      <li>
+        <strong>Threat Model (RP2040 Pico):</strong> Inline MITM attacker executing 5 threat classes—listen, modify (<code>45 &deg;C &rarr; 22 &deg;C</code>), replay, pre-play, and delay/drop.
+      </li>
+      <li>
+        <strong>Defense Schemes:</strong> Compares <code>D0</code> (plaintext I2C baseline), <code>D1a</code> (Counter + HMAC against modify/replay), and <code>D1b</code> (Nonce + HMAC fresh challenge against pre-play), paired with a fail-safe timeout policy.
+      </li>
+      <li>
+        <strong>Evaluation Plan:</strong> 10 repeated trials per attack/defense configuration using USB Serial + Python CSV logging and a Logic Analyzer (<code>PulseView</code>) for exact I2C frame timing and crypto latency overhead.
+      </li>
+    </ul>
+
+    <div class="project-modal-actions">
+      <a
+        class="btn btn-navy btn-sm"
+        href="https://github.com/rimakasem234-sudo/I2C-Bus-MITM-Lightweight-Defense"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        View on GitHub
+      </a>
+      <button type="button" class="btn btn-outline-navy btn-sm" data-close-modal>
         Close
       </button>
     </div>
