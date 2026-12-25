@@ -1397,3 +1397,21 @@ a.contact-card:hover {
 .project-card.project-amber {
   border-left: 4px solid #f59e0b;
 }
+
+.pub-visual {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #e2e8f0;
+}
+
+.pub-visual img {
+  width: 100%;
+  height: auto;
+  max-height: 360px;
+  object-fit: contain;
+  display: block;
+}
