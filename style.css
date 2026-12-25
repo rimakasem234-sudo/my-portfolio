@@ -1395,5 +1395,5 @@ a.contact-card:hover {
 }
 
 .project-card.project-amber {
-  border-left: 4px solid var(--amber);
+  border-left: 4px solid #f59e0b;
 }
