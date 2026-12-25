@@ -1393,3 +1393,7 @@ a.contact-card:hover {
     padding: 1.35rem;
   }
 }
+
+.project-card.project-amber {
+  border-left: 4px solid var(--amber);
+}
